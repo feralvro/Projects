@@ -2,11 +2,11 @@
  "aviso": "Registros publicos de los condados. El catastro va con ~2 semanas de retraso sobre el registro. Hipotecas de Opendoor Home Loans: solo Maricopa, no es el volumen nacional. Margen bruto = venta - compra, sin reformas, comisiones ni costes de tenencia. Texas no publica precios de venta.",
  "condados": [
   {
-   "altas": 1,
-   "bajas": 3,
+   "altas": 0,
+   "bajas": 0,
    "casas": 323,
    "ciudad": "Phoenix",
-   "dias_en_cartera_mediana": 105,
+   "dias_en_cartera_mediana": 106,
    "estado": "AZ",
    "historial": [
     [
@@ -244,6 +244,10 @@
     [
      "2026-11-27",
      323
+    ],
+    [
+     "2026-11-28",
+     323
     ]
    ],
    "id": "maricopa_az",
@@ -254,7 +258,7 @@
   },
   {
    "altas": 0,
-   "bajas": 1,
+   "bajas": 0,
    "casas": 78,
    "ciudad": "Tucson",
    "dias_en_cartera_mediana": null,
@@ -491,6 +495,10 @@
     [
      "2026-11-27",
      78
+    ],
+    [
+     "2026-11-28",
+     78
     ]
    ],
    "id": "pima_az",
@@ -504,7 +512,7 @@
    "bajas": 0,
    "casas": 172,
    "ciudad": "Houston",
-   "dias_en_cartera_mediana": 197.5,
+   "dias_en_cartera_mediana": 198.5,
    "estado": "TX",
    "historial": [
     [
@@ -742,6 +750,10 @@
     [
      "2026-11-27",
      172
+    ],
+    [
+     "2026-11-28",
+     172
     ]
    ],
    "id": "harris_tx",
@@ -755,7 +767,7 @@
    "bajas": 0,
    "casas": 103,
    "ciudad": "Dallas norte",
-   "dias_en_cartera_mediana": 112,
+   "dias_en_cartera_mediana": 113,
    "estado": "TX",
    "historial": [
     [
@@ -989,10 +1001,14 @@
     [
      "2026-11-27",
      103
+    ],
+    [
+     "2026-11-28",
+     103
     ]
    ],
    "id": "collin_tx",
-   "mas_de_90_dias_pct": 67.0,
+   "mas_de_90_dias_pct": 68.0,
    "nombre": "Collin",
    "ok": true,
    "ultima_fecha": "2026-11-10"
@@ -1239,6 +1255,10 @@
     ],
     [
      "2026-11-27",
+     62
+    ],
+    [
+     "2026-11-28",
      62
     ]
    ],
@@ -1491,6 +1511,10 @@
     [
      "2026-11-27",
      57
+    ],
+    [
+     "2026-11-28",
+     57
     ]
    ],
    "id": "williamson_tx",
@@ -1742,6 +1766,10 @@
     [
      "2026-11-27",
      17
+    ],
+    [
+     "2026-11-28",
+     17
     ]
    ],
    "id": "fortbend_tx",
@@ -1752,7 +1780,7 @@
   }
  ],
  "errores": {},
- "fecha": "2026-11-27",
+ "fecha": "2026-11-28",
  "llamadas": {
   "collin_tx": 1,
   "denton_tx": 1,
@@ -1760,26 +1788,26 @@
   "fred": 14,
   "harris_tx": 1,
   "maricopa_az": 1,
-  "maricopa_catastro": 24,
+  "maricopa_catastro": 16,
   "maricopa_registro": 14,
   "pima_az": 1,
   "williamson_tx": 1
  },
  "maricopa": {
   "anuncios_vs_titulo": {
-   "anuncios_maricopa": 220,
-   "cartera_sin_anunciar": 128,
+   "anuncios_maricopa": 219,
+   "cartera_sin_anunciar": 129,
    "cartera_total": 323,
    "clases": {
-    "comprada_reciente": 12,
-    "en_cartera": 195,
+    "comprada_reciente": 14,
+    "en_cartera": 194,
     "sin_parcela": 1,
-    "sin_titulo_od": 12
+    "sin_titulo_od": 10
    },
-   "comprobados": 220,
-   "consultas_hoy": 8,
+   "comprobados": 219,
+   "consultas_hoy": 3,
    "nota": "Anuncios de Arizona con CP 850/852/853 (aprox. Maricopa). 'en_cartera': la parcela es de Opendoor en el catastro. 'comprada_reciente': el catastro aun no lo refleja pero hay una escritura reciente de Opendoor con el dueno anterior. 'sin_titulo_od': Opendoor la anuncia pero los registros no la ponen a su nombre (posible venta por cuenta del propietario, o escritura aun no indexada). Retraso del catastro: ~2 semanas.",
-   "pct_titulo_od": 94.5
+   "pct_titulo_od": 95.4
   },
   "cartera": {
    "ano_mediana": 2003.0,
@@ -1800,7 +1828,7 @@
    },
    "coste_base": 186,
    "coste_total": 89858330,
-   "dias_en_cartera_mediana": 105,
+   "dias_en_cartera_mediana": 106,
    "mas_de_90_dias_pct": 57.3,
    "por_entidad": {
     "OPENDOOR LLC": 1,
@@ -1813,11 +1841,11 @@
    "precio_compra_sqft_mediana": 241,
    "precio_sobre_valor_fiscal": 1.162,
    "reparto_dias_en_cartera": {
-    "0-30": 31,
+    "0-30": 27,
     "181-365": 48,
-    "31-60": 58,
+    "31-60": 54,
     "365+": 13,
-    "61-90": 49,
+    "61-90": 57,
     "91-180": 124
    },
    "reparto_precio": {
@@ -1828,7 +1856,7 @@
     "750k+": 16,
     "<250k": 7
    },
-   "retraso_catastro_dias": 14,
+   "retraso_catastro_dias": 15,
    "sqft_mediana": 1862.0,
    "ultima_escritura_catastro": "2026-11-13"
   },
@@ -4349,5 +4377,5 @@
    }
   ]
  },
- "obtenido_utc": "2026-11-27T22:59:26+00:00"
+ "obtenido_utc": "2026-11-28T21:54:38+00:00"
 }
