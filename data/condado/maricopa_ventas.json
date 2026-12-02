@@ -1259,5 +1259,57 @@
   "venta_escritura": "20260653273",
   "venta_f": "2026-11-13",
   "venta_p": null
+ },
+ {
+  "apn": "30349561",
+  "ciudad": "Chandler",
+  "compra_f": "2026-07-30",
+  "compra_p": 803100,
+  "cp": "85248",
+  "detectada": "2026-12-02",
+  "dias": 106,
+  "sqft": 2696,
+  "venta_escritura": "20260653782",
+  "venta_f": "2026-11-13",
+  "venta_p": null
+ },
+ {
+  "apn": "30412883",
+  "ciudad": "Gilbert",
+  "compra_f": "2026-08-26",
+  "compra_p": 476800,
+  "cp": "85234",
+  "detectada": "2026-12-02",
+  "dias": 79,
+  "sqft": 1696,
+  "venta_escritura": "20260654156",
+  "venta_f": "2026-11-13",
+  "venta_p": null
+ },
+ {
+  "apn": "50207063",
+  "ciudad": "Surprise",
+  "compra_f": "2026-05-20",
+  "compra_p": 480000,
+  "cp": "85388",
+  "detectada": "2026-12-02",
+  "dias": 177,
+  "sqft": 2913,
+  "venta_escritura": "20260653489",
+  "venta_f": "2026-11-13",
+  "venta_p": null
+ },
+ {
+  "apn": "50207591",
+  "ciudad": "Surprise",
+  "compra_f": "2026-05-14",
+  "compra_p": 508700,
+  "cp": "85388",
+  "detectada": "2026-12-02",
+  "dias": 183,
+  "sqft": 2527,
+  "venta_escritura": "20260654203",
+  "venta_f": "2026-11-13",
+  "venta_p": null
  }
 ]
