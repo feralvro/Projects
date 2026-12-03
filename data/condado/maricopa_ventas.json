@@ -1151,10 +1151,13 @@
   "cp": "85022",
   "detectada": "2026-11-18",
   "dias": 153,
+  "margen_bruto": -43600,
+  "margen_bruto_pct": -7.28,
+  "precio_visto": "2026-12-03",
   "sqft": 2039,
   "venta_escritura": "20260634455",
   "venta_f": "2026-11-03",
-  "venta_p": null
+  "venta_p": 555000
  },
  {
   "apn": "20141039",
@@ -1177,10 +1180,13 @@
   "cp": "85338",
   "detectada": "2026-11-20",
   "dias": 198,
+  "margen_bruto": -65000,
+  "margen_bruto_pct": -13.27,
+  "precio_visto": "2026-12-03",
   "sqft": 2719,
   "venta_escritura": "20260639159",
   "venta_f": "2026-11-05",
-  "venta_p": null
+  "venta_p": 425000
  },
  {
   "apn": "50919562",
@@ -1310,6 +1316,32 @@
   "sqft": 2527,
   "venta_escritura": "20260654203",
   "venta_f": "2026-11-13",
+  "venta_p": null
+ },
+ {
+  "apn": "10597517",
+  "ciudad": "Phoenix",
+  "compra_f": "2026-06-29",
+  "compra_p": 500000,
+  "cp": "85041",
+  "detectada": "2026-12-03",
+  "dias": 140,
+  "sqft": 3156,
+  "venta_escritura": "20260657021",
+  "venta_f": "2026-11-16",
+  "venta_p": null
+ },
+ {
+  "apn": "50353793",
+  "ciudad": "Sun City West",
+  "compra_f": "2026-04-10",
+  "compra_p": 624400,
+  "cp": "85375",
+  "detectada": "2026-12-03",
+  "dias": 220,
+  "sqft": 2593,
+  "venta_escritura": "20260656950",
+  "venta_f": "2026-11-16",
   "venta_p": null
  }
 ]
