@@ -277,9 +277,9 @@
    "ultima_fecha": "2026-11-16"
   },
   {
-   "altas": 0,
-   "bajas": 0,
-   "casas": 78,
+   "altas": 1,
+   "bajas": 2,
+   "casas": 77,
    "ciudad": "Tucson",
    "dias_en_cartera_mediana": null,
    "estado": "AZ",
@@ -538,7 +538,7 @@
     ],
     [
      "2026-12-04",
-     78
+     77
     ]
    ],
    "id": "pima_az",
@@ -1370,8 +1370,8 @@
   },
   {
    "altas": 0,
-   "bajas": 0,
-   "casas": 57,
+   "bajas": 3,
+   "casas": 54,
    "ciudad": "Austin norte",
    "dias_en_cartera_mediana": null,
    "estado": "TX",
@@ -1634,7 +1634,7 @@
     ],
     [
      "2026-12-04",
-     57
+     54
     ]
    ],
    "id": "williamson_tx",
@@ -1928,26 +1928,26 @@
   "fred": 14,
   "harris_tx": 1,
   "maricopa_az": 1,
-  "maricopa_catastro": 27,
+  "maricopa_catastro": 17,
   "maricopa_registro": 18,
   "pima_az": 1,
   "williamson_tx": 1
  },
  "maricopa": {
   "anuncios_vs_titulo": {
-   "anuncios_maricopa": 225,
-   "cartera_sin_anunciar": 128,
+   "anuncios_maricopa": 223,
+   "cartera_sin_anunciar": 130,
    "cartera_total": 320,
    "clases": {
     "comprada_reciente": 15,
-    "en_cartera": 192,
+    "en_cartera": 190,
     "sin_parcela": 1,
     "sin_titulo_od": 17
    },
-   "comprobados": 225,
-   "consultas_hoy": 10,
+   "comprobados": 223,
+   "consultas_hoy": 0,
    "nota": "Anuncios de Arizona con CP 850/852/853 (aprox. Maricopa). 'en_cartera': la parcela es de Opendoor en el catastro. 'comprada_reciente': el catastro aun no lo refleja pero hay una escritura reciente de Opendoor con el dueno anterior. 'sin_titulo_od': Opendoor la anuncia pero los registros no la ponen a su nombre (posible venta por cuenta del propietario, o escritura aun no indexada). Retraso del catastro: ~2 semanas.",
-   "pct_titulo_od": 92.4
+   "pct_titulo_od": 92.3
   },
   "cartera": {
    "ano_mediana": 2003,
@@ -2132,7 +2132,7 @@
   },
   "registro": {
    "desde": "2026-01-01",
-   "documentos": 1191,
+   "documentos": 1195,
    "meses": [
     {
      "m": "2004-03",
@@ -2275,7 +2275,7 @@
      "m": "2026-12",
      "p_compra": null,
      "p_venta": null,
-     "pendientes": 7
+     "pendientes": 11
     }
    ],
    "semanas": [
@@ -2459,7 +2459,7 @@
     {
      "hipotecas_ohl": 1,
      "osn_otros": 1,
-     "pendientes": 11,
+     "pendientes": 15,
      "s": "2026-11-30"
     }
    ],
@@ -2473,7 +2473,7 @@
     "osn_otro": 1,
     "osn_sustitucion": 6,
     "otro_od": 6,
-    "traspaso": 49,
+    "traspaso": 53,
     "venta": 101
    }
   },
@@ -4518,5 +4518,5 @@
    }
   ]
  },
- "obtenido_utc": "2026-12-04T03:57:30+00:00"
+ "obtenido_utc": "2026-12-04T22:16:42+00:00"
 }
