@@ -6,7 +6,7 @@
    "bajas": 0,
    "casas": 320,
    "ciudad": "Phoenix",
-   "dias_en_cartera_mediana": 107.0,
+   "dias_en_cartera_mediana": 108.0,
    "estado": "AZ",
    "historial": [
     [
@@ -268,6 +268,10 @@
     [
      "2026-12-04",
      320
+    ],
+    [
+     "2026-12-05",
+     320
     ]
    ],
    "id": "maricopa_az",
@@ -277,8 +281,8 @@
    "ultima_fecha": "2026-11-16"
   },
   {
-   "altas": 1,
-   "bajas": 2,
+   "altas": 0,
+   "bajas": 0,
    "casas": 77,
    "ciudad": "Tucson",
    "dias_en_cartera_mediana": null,
@@ -539,6 +543,10 @@
     [
      "2026-12-04",
      77
+    ],
+    [
+     "2026-12-05",
+     77
     ]
    ],
    "id": "pima_az",
@@ -552,7 +560,7 @@
    "bajas": 0,
    "casas": 172,
    "ciudad": "Houston",
-   "dias_en_cartera_mediana": 204.5,
+   "dias_en_cartera_mediana": 205.5,
    "estado": "TX",
    "historial": [
     [
@@ -814,6 +822,10 @@
     [
      "2026-12-04",
      172
+    ],
+    [
+     "2026-12-05",
+     172
     ]
    ],
    "id": "harris_tx",
@@ -827,7 +839,7 @@
    "bajas": 0,
    "casas": 103,
    "ciudad": "Dallas norte",
-   "dias_en_cartera_mediana": 116,
+   "dias_en_cartera_mediana": 117,
    "estado": "TX",
    "historial": [
     [
@@ -1084,6 +1096,10 @@
     ],
     [
      "2026-12-04",
+     103
+    ],
+    [
+     "2026-12-05",
      103
     ]
    ],
@@ -1360,6 +1376,10 @@
     [
      "2026-12-04",
      62
+    ],
+    [
+     "2026-12-05",
+     62
     ]
    ],
    "id": "denton_tx",
@@ -1370,8 +1390,8 @@
   },
   {
    "altas": 0,
-   "bajas": 3,
-   "casas": 54,
+   "bajas": 1,
+   "casas": 53,
    "ciudad": "Austin norte",
    "dias_en_cartera_mediana": null,
    "estado": "TX",
@@ -1635,6 +1655,10 @@
     [
      "2026-12-04",
      54
+    ],
+    [
+     "2026-12-05",
+     53
     ]
    ],
    "id": "williamson_tx",
@@ -1910,6 +1934,10 @@
     [
      "2026-12-04",
      17
+    ],
+    [
+     "2026-12-05",
+     17
     ]
    ],
    "id": "fortbend_tx",
@@ -1920,7 +1948,7 @@
   }
  ],
  "errores": {},
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "llamadas": {
   "collin_tx": 1,
   "denton_tx": 1,
@@ -1928,26 +1956,26 @@
   "fred": 14,
   "harris_tx": 1,
   "maricopa_az": 1,
-  "maricopa_catastro": 17,
-  "maricopa_registro": 18,
+  "maricopa_catastro": 20,
+  "maricopa_registro": 14,
   "pima_az": 1,
   "williamson_tx": 1
  },
  "maricopa": {
   "anuncios_vs_titulo": {
-   "anuncios_maricopa": 223,
+   "anuncios_maricopa": 224,
    "cartera_sin_anunciar": 130,
    "cartera_total": 320,
    "clases": {
     "comprada_reciente": 15,
     "en_cartera": 190,
     "sin_parcela": 1,
-    "sin_titulo_od": 17
+    "sin_titulo_od": 18
    },
-   "comprobados": 223,
-   "consultas_hoy": 0,
+   "comprobados": 224,
+   "consultas_hoy": 3,
    "nota": "Anuncios de Arizona con CP 850/852/853 (aprox. Maricopa). 'en_cartera': la parcela es de Opendoor en el catastro. 'comprada_reciente': el catastro aun no lo refleja pero hay una escritura reciente de Opendoor con el dueno anterior. 'sin_titulo_od': Opendoor la anuncia pero los registros no la ponen a su nombre (posible venta por cuenta del propietario, o escritura aun no indexada). Retraso del catastro: ~2 semanas.",
-   "pct_titulo_od": 92.3
+   "pct_titulo_od": 91.9
   },
   "cartera": {
    "ano_mediana": 2003,
@@ -1968,7 +1996,7 @@
    },
    "coste_base": 180,
    "coste_total": 86465330,
-   "dias_en_cartera_mediana": 107.0,
+   "dias_en_cartera_mediana": 108.0,
    "mas_de_90_dias_pct": 58.1,
    "por_entidad": {
     "OPENDOOR LLC": 1,
@@ -1981,11 +2009,11 @@
    "precio_compra_sqft_mediana": 241,
    "precio_sobre_valor_fiscal": 1.155,
    "reparto_dias_en_cartera": {
-    "0-30": 17,
+    "0-30": 14,
     "181-365": 55,
-    "31-60": 56,
+    "31-60": 55,
     "365+": 13,
-    "61-90": 61,
+    "61-90": 65,
     "91-180": 118
    },
    "reparto_precio": {
@@ -1996,7 +2024,7 @@
     "750k+": 15,
     "<250k": 7
    },
-   "retraso_catastro_dias": 18,
+   "retraso_catastro_dias": 19,
    "sqft_mediana": 1862,
    "ultima_escritura_catastro": "2026-11-16"
   },
@@ -4518,5 +4546,5 @@
    }
   ]
  },
- "obtenido_utc": "2026-12-04T22:16:42+00:00"
+ "obtenido_utc": "2026-12-05T22:02:49+00:00"
 }

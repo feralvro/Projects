@@ -1,0 +1,205 @@
+{
+ "bytes": 94064,
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@id": "https://www.opendoor.com/#organization",
+   "@type": "Organization",
+   "alternateName": [
+    "Opendoor",
+    "Opendoor.com"
+   ],
+   "areaServed": "US",
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "areaServed": "US",
+     "availableLanguage": [
+      "English",
+      "Spanish"
+     ],
+     "contactType": "customer service",
+     "telephone": "+1-888-352-7075"
+    }
+   ],
+   "description": "Opendoor helps people buy and sell homes with a modern, online-first real estate experience.",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "description": "Request an offer to sell your home online.",
+       "name": "Sell a home to Opendoor",
+       "url": "https://www.opendoor.com/sell"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "description": "Browse and buy homes listed by Opendoor.",
+       "name": "Buy a home with Opendoor",
+       "url": "https://www.opendoor.com/homes"
+      }
+     }
+    ],
+    "name": "Opendoor Services"
+   },
+   "image": "https://www.opendoor.com/logo.svg",
+   "knowsAbout": [
+    "Home selling",
+    "Home buying",
+    "Real estate marketplace",
+    "Residential real estate",
+    "Instant home offers (iBuying)"
+   ],
+   "legalName": "Opendoor Technologies Inc.",
+   "logo": "https://www.opendoor.com/logo.svg",
+   "name": "Opendoor",
+   "sameAs": [
+    "https://en.wikipedia.org/wiki/Opendoor",
+    "https://investor.opendoor.com/",
+    "https://x.com/opendoor",
+    "https://www.facebook.com/OpendoorHQ",
+    "https://www.instagram.com/opendoor",
+    "https://www.tiktok.com/@opendoorhq",
+    "https://www.linkedin.com/company/opendoor-com",
+    "https://www.zillow.com/profile/odhomes",
+    "https://www.realtor.com/realestateagency/665df6954978295d265cf980",
+    "https://www.trustpilot.com/review/opendoor.com",
+    "https://www.youtube.com/c/Opendoor",
+    "https://www.threads.com/@opendoor"
+   ],
+   "url": "https://www.opendoor.com"
+  },
+  {
+   "@context": "https://schema.org/",
+   "@type": [
+    "SingleFamilyResidence"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Helotes",
+    "addressRegion": "TX",
+    "postalCode": "78023",
+    "streetAddress": "11222 Burnt Sienna"
+   },
+   "description": "View photos and details of this 6 bedroom, 3.5 bathroom, 5222 sqft home located at 11222 Burnt Sienna, Helotes, TX 78023.",
+   "floorSize": {
+    "@type": "QuantitativeValue",
+    "unitCode": "FTK",
+    "value": "5222"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 29.551042,
+    "longitude": -98.718282
+   },
+   "image": "https://images.opendoor.com/source/s3/imgdrop-production/ce1501221958405990f1d0d7fe935c51.svg?preset=square-2048",
+   "name": "11222 Burnt Sienna, Helotes, TX 78023",
+   "numberOfBathroomsTotal": "3.5",
+   "numberOfBedrooms": "6",
+   "yearBuilt": "2008"
+  }
+ ],
+ "rutas_json": [
+  "props.pageProps.property.addressToken = 031afe4a-b291-5290-a140-f6b7ef8aba54",
+  "props.pageProps.property.annualPropertyTax = None",
+  "props.pageProps.property.propertyTaxYear = None",
+  "props.pageProps.property.bathrooms = 3.5",
+  "props.pageProps.property.bedrooms = 6",
+  "props.pageProps.property.buyDirectEstimatedMonthlyPayment = None",
+  "props.pageProps.property.buyDirectPrice = None",
+  "props.pageProps.property.buyDirectSavings = None",
+  "props.pageProps.property.canSelfTour = False",
+  "props.pageProps.property.city = Helotes",
+  "props.pageProps.property.daysOnMarket = 0",
+  "props.pageProps.property.description = None",
+  "props.pageProps.property.displayBadge = AVAILABLE_SOON",
+  "props.pageProps.property.dwellingType = HOUSE",
+  "props.pageProps.property.estimatedMonthlyPayment = None",
+  "props.pageProps.property.mortgageOffer = None",
+  "props.pageProps.property.exteriorStories = 2",
+  "props.pageProps.property.floorPlanPhotos[0].level.label = Main level",
+  "props.pageProps.property.floorPlanPhotos[0].level.isBelowGround = False",
+  "props.pageProps.property.floorPlanPhotos[0].level.sequence = 1",
+  "props.pageProps.property.floorPlanPhotos[0].statistics.bedrooms = 3",
+  "props.pageProps.property.floorPlanPhotos[0].statistics.bathrooms = 2",
+  "props.pageProps.property.floorPlanPhotos[0].statistics.livingSquareFootage = 2529",
+  "props.pageProps.property.floorPlanPhotos[0].label = Main Floor",
+  "props.pageProps.property.floorPlanPhotos[0].url = https://images.opendoor.com/source/s3/cabinet-assets/product",
+  "props.pageProps.property.floorPlanPhotos[1].level.label = Upper level",
+  "props.pageProps.property.floorPlanPhotos[1].level.isBelowGround = False",
+  "props.pageProps.property.floorPlanPhotos[1].level.sequence = 2",
+  "props.pageProps.property.floorPlanPhotos[1].statistics.bedrooms = 5",
+  "props.pageProps.property.floorPlanPhotos[1].statistics.bathrooms = 2.5",
+  "props.pageProps.property.floorPlanPhotos[1].statistics.livingSquareFootage = 2729",
+  "props.pageProps.property.floorPlanPhotos[1].label = Second Floor",
+  "props.pageProps.property.floorPlanPhotos[1].url = https://images.opendoor.com/source/s3/cabinet-assets/product",
+  "props.pageProps.property.garageSpaces = 3",
+  "props.pageProps.property.hasCurrentAvailability = True",
+  "props.pageProps.property.hasKnownCurrentAvailability = True",
+  "props.pageProps.property.hasSellerDisclosures = False",
+  "props.pageProps.property.tourBookingListingId = 197487",
+  "props.pageProps.property.hoaMonthlyDues = None",
+  "props.pageProps.property.inventorySource = OPENDOOR",
+  "props.pageProps.property.kitchenCountertop = QUARTZ",
+  "props.pageProps.property.latitude = 29.551042",
+  "props.pageProps.property.listPrice = None",
+  "props.pageProps.property.listingState = AVAILABLE_SOON",
+  "props.pageProps.property.buyDirectStatus = None",
+  "props.pageProps.property.longitude = -98.718282",
+  "props.pageProps.property.mlsAttribution = None",
+  "props.pageProps.property.primaryBedroomLocation = None",
+  "props.pageProps.property.pricePerSqFt = None",
+  "props.pageProps.property.schools[0].gradesOffered = 6-8",
+  "props.pageProps.property.schools[0].greatSchoolsUrl = https://www.greatschools.org/texas/san-antonio/24578-Folks-M",
+  "props.pageProps.property.schools[0].id = 15128753",
+  "props.pageProps.property.schools[0].name = FOLKS MIDDLE SCHOOL",
+  "props.pageProps.property.schools[0].rating = 7",
+  "props.pageProps.property.schools[1].gradesOffered = 9-12",
+  "props.pageProps.property.schools[1].greatSchoolsUrl = https://www.greatschools.org/texas/helotes/5198-Oconnor-High",
+  "props.pageProps.property.schools[1].id = 15114453",
+  "props.pageProps.property.schools[1].name = O'CONNOR HIGH SCHOOL",
+  "props.pageProps.property.schools[1].rating = 8",
+  "props.pageProps.property.schools[2].gradesOffered = PK, K-5",
+  "props.pageProps.property.schools[2].greatSchoolsUrl = https://www.greatschools.org/texas/helotes/5145-Helotes-Elem",
+  "props.pageProps.property.schools[2].id = 15114409",
+  "props.pageProps.property.schools[2].name = HELOTES ELEMENTARY SCHOOL",
+  "props.pageProps.property.schools[2].rating = 9",
+  "props.pageProps.property.shouldShowGuarantee = False",
+  "props.pageProps.property.tour3d = None",
+  "props.pageProps.property.slug = 11222-Burnt-Sienna-Helotes-TX-78023",
+  "props.pageProps.property.sqFtLot = 50094",
+  "props.pageProps.property.sqFtTotalLiving = 5222",
+  "props.pageProps.property.state = TX",
+  "props.pageProps.property.street = 11222 Burnt Sienna",
+  "props.pageProps.property.streetViewImageUrl = https://maps.googleapis.com/maps/api/streetview?size=640x360",
+  "props.pageProps.property.unitNumber = None",
+  "props.pageProps.property.unitType = None",
+  "props.pageProps.property.yearBuilt = 2008",
+  "props.pageProps.property.zip = 78023",
+  "props.pageProps.engagement.viewCount = 11",
+  "props.pageProps.engagement.saveCount = None",
+  "props.isBot = True",
+  "props.originPath = /properties/11222-Burnt-Sienna-Helotes-TX-78023/aid_031afe4a",
+  "props.originUrl = https://www.opendoor.com/properties/11222-Burnt-Sienna-Helot",
+  "props.cosmosPathname = /marketplace/_internal/for-sale/[address_id]",
+  "props.__N_SSP = True",
+  "page = /marketplace/_internal/for-sale/[address_id]",
+  "query.address_id = 031afe4a-b291-5290-a140-f6b7ef8aba54",
+  "buildId = R1HjkfgnKhSWDMuEFYLbH",
+  "assetPrefix = https://cdn-cosmos.opendoor.com/c9d2fcc2aef7d985b1f99e8869ec",
+  "isFallback = False",
+  "isExperimentalCompile = False",
+  "gssp = True",
+  "appGip = True"
+ ],
+ "scripts_json_attrs": [
+  " id=\"__NEXT_DATA__\" type=\"application/json\" crossorigin=\"anonymous\""
+ ],
+ "texto_plano_inicio": " Coming soon - 11222 Burnt Sienna, Helotes, TX 78023 | Opendoor Skip to main content Sell Buy Agents Mortgage Sign in Dashboard 1 of 0 Show all 2 photos Coming soon 11 views 11 views 11222 Burnt Sienna Helotes, TX 78023 6 beds 3.5 baths 5,222 sqft 3 car garage Details Home type Single family Built in 2008 Lot size 1.15 acres HOA None $ — This home is owned by Opendoor. It is not subject to a listing agreement with Opendoor Brokerage, Opendoor Affiliates, or other brokerages. Get notified when this home is available Email me about new homes, updates, and offers from Opendoor Notify me Floorplan Main level 2,529 sqft Upper level 2,729 sqft Schools Helotes Elementary School Elementary · Grades PK, K-5 9 / 10 9 / 10 Folks Middle School Middle · Grades 6-8 7 / 10 7 / 10 O'Connor High School High · Grades 9-12 8 / 10 8 / 10 Ratings by GreatSchools . Explore the neighborhood Get a cash offer on your home See what your home is worth with a free, no-obligation offer. Get offer Scan to get the app "
+}
