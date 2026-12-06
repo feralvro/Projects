@@ -790,5 +790,17 @@
   "ohl_total": 19,
   "pima_az": 77,
   "williamson_tx": 53
+ },
+ {
+  "cartera_maricopa": 320,
+  "collin_tx": 103,
+  "denton_tx": 62,
+  "f": "2026-12-06",
+  "fortbend_tx": 17,
+  "harris_tx": 172,
+  "maricopa_az": 320,
+  "ohl_total": 19,
+  "pima_az": 77,
+  "williamson_tx": 53
  }
 ]
