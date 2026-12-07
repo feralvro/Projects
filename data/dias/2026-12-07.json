@@ -1,0 +1,644 @@
+{
+ "altas_por_estado": {
+  "AZ": 1,
+  "CA": 1,
+  "DC": 1,
+  "IN": 1,
+  "MD": 1,
+  "NC": 1,
+  "NV": 1
+ },
+ "aviso": "Conteo propio sobre el sitemap publico de Opendoor. Solo ve lo que esta anunciado a la venta: no ve lo comprado y aun sin listar ni lo que esta bajo contrato. Una casa que desaparece puede haberse vendido, retirado o vuelto a listar con otra direccion: NO afirmar que se ha vendido. La antiguedad se cuenta desde que empezamos a medir, salvo los campos '_real_', que usan la fecha de publicacion de la propia ficha. Las casas de la primera foto no cuentan para edades ni cohortes.",
+ "bajas_por_estado": {
+  "CO": 1,
+  "CT": 1,
+  "FL": 1,
+  "IN": 1,
+  "NV": 2
+ },
+ "clasificacion": {
+  "a_venta_30d": 1731,
+  "a_venta_hoy": 523,
+  "clasificadas": 5287,
+  "cobertura_pct": 100.0,
+  "dias_proximamente_mediana": 27,
+  "en_venta": 5268,
+  "en_venta_estimadas": 5268,
+  "nota": "'Available soon': casas que ya son de Opendoor (lo dice la propia ficha) pero aun sin precio ni a la venta, normalmente en reforma. Estan en el sitemap. Las estimadas extrapolan la proporcion de las fichas ya leidas al total.",
+  "pendiente": 0,
+  "precio_previsto_mediana": 1410927.0,
+  "proximamente": 19,
+  "proximamente_estimadas": 19,
+  "proximamente_pct": 0.4,
+  "proximamente_por_estado": {
+   "CA": 2,
+   "GA": 1,
+   "IA": 1,
+   "IL": 2,
+   "MD": 2,
+   "NC": 3,
+   "NH": 1,
+   "NY": 1,
+   "OR": 2,
+   "TX": 1,
+   "VA": 1,
+   "WV": 2
+  },
+  "vistas_hoy": 0
+ },
+ "cohortes": [
+  {
+   "n": 434,
+   "s30": 11.5,
+   "s60": 25.6,
+   "s7": 2.5,
+   "s90": null,
+   "semana": "2026-09-28"
+  },
+  {
+   "n": 297,
+   "s30": 9.1,
+   "s60": null,
+   "s7": 1.0,
+   "s90": null,
+   "semana": "2026-10-05"
+  },
+  {
+   "n": 263,
+   "s30": 11.8,
+   "s60": null,
+   "s7": 1.9,
+   "s90": null,
+   "semana": "2026-10-12"
+  },
+  {
+   "n": 249,
+   "s30": 7.6,
+   "s60": null,
+   "s7": 0.8,
+   "s90": null,
+   "semana": "2026-10-19"
+  },
+  {
+   "n": 255,
+   "s30": 6.3,
+   "s60": null,
+   "s7": 1.2,
+   "s90": null,
+   "semana": "2026-10-26"
+  },
+  {
+   "n": 261,
+   "s30": null,
+   "s60": null,
+   "s7": 0.0,
+   "s90": null,
+   "semana": "2026-11-02"
+  },
+  {
+   "n": 186,
+   "s30": null,
+   "s60": null,
+   "s7": 0.5,
+   "s90": null,
+   "semana": "2026-11-09"
+  },
+  {
+   "n": 195,
+   "s30": null,
+   "s60": null,
+   "s7": 0.5,
+   "s90": null,
+   "semana": "2026-11-16"
+  },
+  {
+   "n": 144,
+   "s30": null,
+   "s60": null,
+   "s7": 0.0,
+   "s90": null,
+   "semana": "2026-11-23"
+  },
+  {
+   "n": 138,
+   "s30": null,
+   "s60": null,
+   "s7": null,
+   "s90": null,
+   "semana": "2026-11-30"
+  },
+  {
+   "n": 3,
+   "s30": null,
+   "s60": null,
+   "s7": null,
+   "s90": null,
+   "semana": "2026-12-07"
+  }
+ ],
+ "cp_distintos": 2734,
+ "cp_top_25": {
+  "27603": 10,
+  "27703": 10,
+  "28025": 10,
+  "28078": 10,
+  "28215": 14,
+  "28277": 12,
+  "29229": 11,
+  "29485": 13,
+  "29720": 12,
+  "30016": 11,
+  "30041": 10,
+  "30052": 13,
+  "30135": 16,
+  "30157": 15,
+  "30253": 11,
+  "30680": 11,
+  "37042": 13,
+  "37211": 11,
+  "75068": 13,
+  "76502": 13,
+  "78130": 11,
+  "85138": 13,
+  "85143": 11,
+  "85338": 12,
+  "85396": 12
+ },
+ "dias_hasta_salir_mediana": 52.0,
+ "dias_listadas_mediana": 71,
+ "dias_mercado_real_mediana": 111,
+ "edad_listadas": {
+  "0-7": 141,
+  "120+": 0,
+  "31-60": 974,
+  "61-90": 3623,
+  "8-30": 549,
+  "91-120": 0
+ },
+ "edad_real_base": 3976,
+ "edad_real_listadas": {
+  "0-7": 87,
+  "120+": 1101,
+  "31-60": 973,
+  "61-90": 894,
+  "8-30": 387,
+  "91-120": 534
+ },
+ "edad_real_listadas_mediana": 81.0,
+ "edad_salidas_30d": {
+  "0-7": 2,
+  "120+": 0,
+  "31-60": 128,
+  "61-90": 22,
+  "8-30": 43,
+  "91-120": 0
+ },
+ "empleo": {
+  "claves": {
+   "escrow_title": 2,
+   "hipoteca": 1,
+   "operaciones_casas": 3,
+   "pricing": 3
+  },
+  "metodo": "enlaces",
+  "por_departamento": {
+   "Finance": 7,
+   "Growth & Marketing": 2,
+   "Legal": 5,
+   "Open Services": 1,
+   "Operations": 4,
+   "Pricing": 1,
+   "Research & Development": 14,
+   "Sales & Partnership": 23
+  },
+  "puestos": [
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Payroll and Equity Analyst Toronto, Canada"
+   },
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Payroll and Equity Analyst Phoenix, AZ"
+   },
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Senior Financial Analyst Toronto, Canada"
+   },
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Senior Manager, Finance Toronto, Canada"
+   },
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Senior Manager, Finance Miami, FL"
+   },
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Senior Manager, Finance San Francisco, CA"
+   },
+   {
+    "d": "Finance",
+    "l": null,
+    "t": "Senior Tax Analyst San Francisco, CA"
+   },
+   {
+    "d": "Growth & Marketing",
+    "l": null,
+    "t": "Sr. Manager, Performance Marketing Miami, FL · Tempe, AZ · Toronto, Canada"
+   },
+   {
+    "d": "Growth & Marketing",
+    "l": null,
+    "t": "VP of Brand Marketing Miami, FL · Toronto, Canada"
+   },
+   {
+    "d": "Legal",
+    "l": null,
+    "t": "Compliance Manager, Mortgage San Francisco, CA · Tempe, AZ"
+   },
+   {
+    "d": "Legal",
+    "l": null,
+    "t": "Counsel, Commercial San Francisco, CA · Tempe, AZ"
+   },
+   {
+    "d": "Legal",
+    "l": null,
+    "t": "Legal Operations Specialist Tempe, AZ"
+   },
+   {
+    "d": "Legal",
+    "l": null,
+    "t": "Legal Operations Specialist Toronto, Canada"
+   },
+   {
+    "d": "Legal",
+    "l": null,
+    "t": "Title & Escrow Compliance Lead Miami, FL · Tempe, AZ"
+   },
+   {
+    "d": "Open Services",
+    "l": null,
+    "t": "AI Engineer - Escrow OS National Miami, FL · Tempe, AZ"
+   },
+   {
+    "d": "Operations",
+    "l": null,
+    "t": "Executive Experience Specialist Tempe, AZ"
+   },
+   {
+    "d": "Operations",
+    "l": null,
+    "t": "Homes Project Manager Austin, TX · Greensboro, NC · Miami, FL"
+   },
+   {
+    "d": "Operations",
+    "l": null,
+    "t": "Homes Project Manager Toronto, Canada"
+   },
+   {
+    "d": "Operations",
+    "l": null,
+    "t": "Homes Project Manager Miami, FL"
+   },
+   {
+    "d": "Pricing",
+    "l": null,
+    "t": "Portfolio Manager Tempe, AZ"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Agentic Analytics Engineer Miami, FL"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Agentic Analytics Engineer Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Applied Scientist, AI/ML Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Applied Scientist, AI/ML Miami, FL · Seattle, WA"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Applied Scientist, Growth Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Applied Scientist, Growth Miami, FL · Seattle, WA"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Applied Scientist, Pricing Miami, FL · Seattle, WA"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Applied Scientist, Pricing Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Data Scientist Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Data Scientist Miami, FL · Seattle, WA"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Machine Learning Engineer Miami, FL · Seattle, WA"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Machine Learning Engineer Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Software Engineer Toronto, Canada"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Software Engineer Miami, FL"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Agent Home Sales Advisor Tempe, AZ"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Customer Experience Specialist Miami, FL · Phoenix, AZ"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Head of Agent Partnerships & Industry Relations Miami, FL"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner Remote (United States)"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner - CA Real Estate License Required Los Angeles, CA · Remote (United States)"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner - Real Estate License Required Miami, FL · Phoenix, AZ · Tempe, AZ"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner — Georgia Real Estate License Required Atlanta, GA"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner — North Carolina Real Estate License Required Raleigh, NC"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner — South Carolina Real Estate License Required Columbia, SC"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner — Tennessee Real Estate License Required Nashville, TN"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Listing Partner — Texas Real Estate License Required Austin, TX"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Manager, Home Sales Advisors Tempe, AZ"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Sales Support Specialist Tempe, AZ"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Application Security Engineer Toronto, Canada"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Application Security Engineer Miami, FL"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Enterprise Security Engineer Miami, FL"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Enterprise Security Engineer Toronto, Canada"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Information Systems Engineer Toronto, Canada"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Infrastructure Security Engineer Miami, FL"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Infrastructure Security Engineer Toronto, Canada"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "IT Systems Specialist Miami, FL"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Senior Investigator, Home Safety Toronto, Canada"
+   },
+   {
+    "d": "Sales & Partnership",
+    "l": null,
+    "t": "Senior Operations Manager, Home Safety Toronto, Canada"
+   }
+  ],
+  "total": 57
+ },
+ "estados_distintos": 43,
+ "fecha": "2026-12-07",
+ "fuente": "https://www.opendoor.com/sitemaps/listings.xml",
+ "inicio_medicion": "2026-09-27",
+ "lastmod_hoy": 0,
+ "nuevos": 7,
+ "obtenido_utc": "2026-12-07T05:06:09+00:00",
+ "por_estado": {
+  "AL": 93,
+  "AR": 1,
+  "AZ": 343,
+  "CA": 265,
+  "CO": 172,
+  "CT": 1,
+  "DC": 5,
+  "DE": 12,
+  "FL": 419,
+  "GA": 657,
+  "IA": 1,
+  "ID": 12,
+  "IL": 56,
+  "IN": 133,
+  "KS": 20,
+  "KY": 20,
+  "LA": 25,
+  "MA": 21,
+  "MD": 58,
+  "ME": 1,
+  "MI": 61,
+  "MN": 84,
+  "MO": 92,
+  "MS": 2,
+  "NC": 652,
+  "NH": 3,
+  "NJ": 28,
+  "NM": 35,
+  "NV": 96,
+  "NY": 16,
+  "OH": 153,
+  "OK": 50,
+  "OR": 81,
+  "PA": 32,
+  "SC": 285,
+  "TN": 236,
+  "TX": 835,
+  "UT": 25,
+  "VA": 112,
+  "VT": 1,
+  "WA": 72,
+  "WI": 14,
+  "WV": 7
+ },
+ "precios": {
+  "ano_construccion_mediana": 1995,
+  "bloqueado": false,
+  "cobertura": 5268,
+  "cobertura_pct": 99.6,
+  "codigos_http": {
+   "200": 600
+  },
+  "con_concesion_pct": 22.2,
+  "con_precio_hoy": 591,
+  "con_recorte_pct": 53.8,
+  "concesion_media": 5901,
+  "consultadas_hoy": 600,
+  "errores_hoy": 9,
+  "estado_ficha": {
+   "en_venta": 5268
+  },
+  "habitaciones_mediana": 3.0,
+  "listada_por_top": {},
+  "nota": "Cobertura parcial y creciente: se comprueban hasta 600 fichas de propiedad al dia. El precio de venta que ensena Opendoor ya lleva su descuento estandar del 1% sobre el precio de lista; aqui se deshace ese descuento para dar el precio de lista real. Ese 1% NO es un recorte.",
+  "pago_estimado_medio": 1820,
+  "precio_mediana": 355000,
+  "precio_mediana_por_estado": {
+   "AL": 237000,
+   "AZ": 396000,
+   "CA": 581000,
+   "CO": 482500,
+   "DE": 336500,
+   "FL": 335000,
+   "GA": 348000,
+   "ID": 447500,
+   "IL": 324000,
+   "IN": 263000,
+   "KS": 318000,
+   "KY": 335000,
+   "LA": 220000,
+   "MA": 591000,
+   "MD": 412500,
+   "MI": 280000,
+   "MN": 346000,
+   "MO": 306500,
+   "NC": 332000,
+   "NJ": 586500,
+   "NM": 335000,
+   "NV": 410000,
+   "NY": 620000,
+   "OH": 284000,
+   "OK": 239500,
+   "OR": 472000,
+   "PA": 308000,
+   "SC": 283000,
+   "TN": 360000,
+   "TX": 315000,
+   "UT": 535000,
+   "VA": 427000,
+   "WA": 697000,
+   "WI": 577500
+  },
+  "precio_medio": 412753,
+  "precio_por_sqft_medio": 214,
+  "recorte_medio_hoy_pct": 2.14,
+  "recortes_hoy": 14,
+  "reparto_precio": {
+   "200-300k": 1363,
+   "300-400k": 1423,
+   "400-500k": 810,
+   "500-750k": 881,
+   "750k+": 368,
+   "<200k": 423
+  },
+  "retirada_previa_base": 3976,
+  "retirada_previa_pct": 20.3,
+  "sqft_mediana": 1817,
+  "valor_listado_estimado": 2182227215,
+  "valor_listado_muestra": 2174384900
+ },
+ "primera_pasada": false,
+ "reapariciones": 4,
+ "retencion_precio_hoy": 97.78,
+ "retirados": 6,
+ "salidas_30d": 987,
+ "salidas_7d": 259,
+ "total": 5287,
+ "urls_sin_patron": 176,
+ "valor_salido_30d": 368892000,
+ "valor_salido_30d_base": 982,
+ "valor_salido_hoy": 2999000,
+ "valor_salido_hoy_base": 6,
+ "version": 3
+}
