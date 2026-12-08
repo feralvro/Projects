@@ -1167,10 +1167,11 @@
   "cp": "85083",
   "detectada": "2026-11-20",
   "dias": 7,
+  "precio_visto": "2026-12-08",
   "sqft": 3153,
   "venta_escritura": "20260639128",
   "venta_f": "2026-11-05",
-  "venta_p": null
+  "venta_p": 565000
  },
  {
   "apn": "50007260",
@@ -1196,10 +1197,13 @@
   "cp": "85379",
   "detectada": "2026-11-21",
   "dias": 91,
+  "margen_bruto": -45100,
+  "margen_bruto_pct": -9.91,
+  "precio_visto": "2026-12-08",
   "sqft": 2066,
   "venta_escritura": "20260641149",
   "venta_f": "2026-11-06",
-  "venta_p": null
+  "venta_p": 410000
  },
  {
   "apn": "30298141",
@@ -1209,10 +1213,13 @@
   "cp": "85233",
   "detectada": "2026-11-24",
   "dias": 229,
+  "margen_bruto": -16800,
+  "margen_bruto_pct": -4.22,
+  "precio_visto": "2026-12-08",
   "sqft": 1543,
   "venta_escritura": "20260644084",
   "venta_f": "2026-11-09",
-  "venta_p": null
+  "venta_p": 381000
  },
  {
   "apn": "31204496",
@@ -1342,6 +1349,58 @@
   "sqft": 2593,
   "venta_escritura": "20260656950",
   "venta_f": "2026-11-16",
+  "venta_p": null
+ },
+ {
+  "apn": "11849041",
+  "ciudad": "Phoenix",
+  "compra_f": "2026-09-28",
+  "compra_p": null,
+  "cp": "85003",
+  "detectada": "2026-12-08",
+  "dias": 50,
+  "sqft": 1585,
+  "venta_escritura": "20260658282",
+  "venta_f": "2026-11-17",
+  "venta_p": null
+ },
+ {
+  "apn": "13439533",
+  "ciudad": "Mesa",
+  "compra_f": "2026-09-30",
+  "compra_p": null,
+  "cp": "85202",
+  "detectada": "2026-12-08",
+  "dias": 49,
+  "sqft": 988,
+  "venta_escritura": "20260660927",
+  "venta_f": "2026-11-18",
+  "venta_p": null
+ },
+ {
+  "apn": "30126772",
+  "ciudad": "Phoenix",
+  "compra_f": "2026-08-31",
+  "compra_p": 427600,
+  "cp": "85042",
+  "detectada": "2026-12-08",
+  "dias": 79,
+  "sqft": 1902,
+  "venta_escritura": "20260660186",
+  "venta_f": "2026-11-18",
+  "venta_p": null
+ },
+ {
+  "apn": "50917273",
+  "ciudad": "Surprise",
+  "compra_f": "2026-05-14",
+  "compra_p": 355000,
+  "cp": "85379",
+  "detectada": "2026-12-08",
+  "dias": 188,
+  "sqft": 1495,
+  "venta_escritura": "20260661115",
+  "venta_f": "2026-11-18",
   "venta_p": null
  }
 ]

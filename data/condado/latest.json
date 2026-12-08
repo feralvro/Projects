@@ -2,11 +2,11 @@
  "aviso": "Registros publicos de los condados. El catastro va con ~2 semanas de retraso sobre el registro. Hipotecas de Opendoor Home Loans: solo Maricopa, no es el volumen nacional. Margen bruto = venta - compra, sin reformas, comisiones ni costes de tenencia. Texas no publica precios de venta.",
  "condados": [
   {
-   "altas": 0,
-   "bajas": 0,
-   "casas": 320,
+   "altas": 3,
+   "bajas": 4,
+   "casas": 319,
    "ciudad": "Phoenix",
-   "dias_en_cartera_mediana": 110.0,
+   "dias_en_cartera_mediana": 111,
    "estado": "AZ",
    "historial": [
     [
@@ -280,18 +280,22 @@
     [
      "2026-12-07",
      320
+    ],
+    [
+     "2026-12-08",
+     319
     ]
    ],
    "id": "maricopa_az",
-   "mas_de_90_dias_pct": 58.1,
+   "mas_de_90_dias_pct": 58.3,
    "nombre": "Maricopa",
    "ok": true,
-   "ultima_fecha": "2026-11-16"
+   "ultima_fecha": "2026-11-18"
   },
   {
-   "altas": 0,
-   "bajas": 0,
-   "casas": 77,
+   "altas": 3,
+   "bajas": 2,
+   "casas": 78,
    "ciudad": "Tucson",
    "dias_en_cartera_mediana": null,
    "estado": "AZ",
@@ -563,6 +567,10 @@
     [
      "2026-12-07",
      77
+    ],
+    [
+     "2026-12-08",
+     78
     ]
    ],
    "id": "pima_az",
@@ -576,7 +584,7 @@
    "bajas": 0,
    "casas": 172,
    "ciudad": "Houston",
-   "dias_en_cartera_mediana": 207.5,
+   "dias_en_cartera_mediana": 208.5,
    "estado": "TX",
    "historial": [
     [
@@ -850,6 +858,10 @@
     [
      "2026-12-07",
      172
+    ],
+    [
+     "2026-12-08",
+     172
     ]
    ],
    "id": "harris_tx",
@@ -859,11 +871,11 @@
    "ultima_fecha": "2026-09-14"
   },
   {
-   "altas": 3,
-   "bajas": 3,
+   "altas": 0,
+   "bajas": 0,
    "casas": 103,
    "ciudad": "Dallas norte",
-   "dias_en_cartera_mediana": 118,
+   "dias_en_cartera_mediana": 119,
    "estado": "TX",
    "historial": [
     [
@@ -1133,10 +1145,14 @@
     [
      "2026-12-07",
      103
+    ],
+    [
+     "2026-12-08",
+     103
     ]
    ],
    "id": "collin_tx",
-   "mas_de_90_dias_pct": 68.0,
+   "mas_de_90_dias_pct": 68.9,
    "nombre": "Collin",
    "ok": true,
    "ultima_fecha": "2026-11-19"
@@ -1419,6 +1435,10 @@
     ],
     [
      "2026-12-07",
+     62
+    ],
+    [
+     "2026-12-08",
      62
     ]
    ],
@@ -1707,6 +1727,10 @@
     [
      "2026-12-07",
      53
+    ],
+    [
+     "2026-12-08",
+     53
     ]
    ],
    "id": "williamson_tx",
@@ -1994,6 +2018,10 @@
     [
      "2026-12-07",
      17
+    ],
+    [
+     "2026-12-08",
+     17
     ]
    ],
    "id": "fortbend_tx",
@@ -2004,7 +2032,7 @@
   }
  ],
  "errores": {},
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "llamadas": {
   "collin_tx": 1,
   "denton_tx": 1,
@@ -2012,81 +2040,81 @@
   "fred": 14,
   "harris_tx": 1,
   "maricopa_az": 1,
-  "maricopa_catastro": 18,
-  "maricopa_registro": 14,
+  "maricopa_catastro": 35,
+  "maricopa_registro": 20,
   "pima_az": 1,
   "williamson_tx": 1
  },
  "maricopa": {
   "anuncios_vs_titulo": {
    "anuncios_maricopa": 224,
-   "cartera_sin_anunciar": 130,
-   "cartera_total": 320,
+   "cartera_sin_anunciar": 127,
+   "cartera_total": 319,
    "clases": {
-    "comprada_reciente": 15,
-    "en_cartera": 190,
+    "comprada_reciente": 17,
+    "en_cartera": 192,
     "sin_parcela": 1,
-    "sin_titulo_od": 18
+    "sin_titulo_od": 14
    },
    "comprobados": 224,
-   "consultas_hoy": 1,
+   "consultas_hoy": 10,
    "nota": "Anuncios de Arizona con CP 850/852/853 (aprox. Maricopa). 'en_cartera': la parcela es de Opendoor en el catastro. 'comprada_reciente': el catastro aun no lo refleja pero hay una escritura reciente de Opendoor con el dueno anterior. 'sin_titulo_od': Opendoor la anuncia pero los registros no la ponen a su nombre (posible venta por cuenta del propietario, o escritura aun no indexada). Retraso del catastro: ~2 semanas.",
-   "pct_titulo_od": 91.9
+   "pct_titulo_od": 93.7
   },
   "cartera": {
-   "ano_mediana": 2003,
-   "casas": 320,
+   "ano_mediana": 2003.0,
+   "casas": 319,
    "ciudades": {
     "Buckeye": 31,
     "Chandler": 13,
     "El Mirage": 10,
-    "Gilbert": 28,
+    "Gilbert": 29,
     "Glendale": 17,
     "Goodyear": 17,
     "Litchfield Park": 6,
     "Mesa": 35,
     "Peoria": 20,
-    "Phoenix": 71,
+    "Phoenix": 70,
     "Scottsdale": 15,
-    "Surprise": 17
+    "Surprise": 16
    },
-   "coste_base": 180,
-   "coste_total": 86465330,
-   "dias_en_cartera_mediana": 110.0,
-   "mas_de_90_dias_pct": 58.1,
+   "coste_base": 178,
+   "coste_total": 85682730,
+   "dias_en_cartera_mediana": 111,
+   "mas_de_90_dias_pct": 58.3,
    "por_entidad": {
     "OPENDOOR LLC": 1,
     "OPENDOOR PROPERTY C LLC": 3,
     "OPENDOOR PROPERTY D LLC": 1,
     "OPENDOOR PROPERTY J LLC": 57,
-    "OPENDOOR PROPERTY TRUST I": 258
+    "OPENDOOR PROPERTY TRUST I": 257
    },
    "precio_compra_mediana": 426300,
-   "precio_compra_sqft_mediana": 241,
+   "precio_compra_sqft_mediana": 242,
    "precio_sobre_valor_fiscal": 1.155,
    "reparto_dias_en_cartera": {
-    "0-30": 8,
+    "0-30": 11,
     "181-365": 58,
     "31-60": 60,
     "365+": 13,
-    "61-90": 66,
+    "61-90": 62,
     "91-180": 115
    },
    "reparto_precio": {
     "250-300k": 12,
-    "300-400k": 55,
-    "400-500k": 51,
+    "300-400k": 54,
+    "400-500k": 50,
     "500-750k": 40,
     "750k+": 15,
     "<250k": 7
    },
-   "retraso_catastro_dias": 21,
-   "sqft_mediana": 1862,
-   "ultima_escritura_catastro": "2026-11-16"
+   "retraso_catastro_dias": 20,
+   "sqft_mediana": 1862.0,
+   "ultima_escritura_catastro": "2026-11-18"
   },
   "hipotecas_ohl": {
-   "attach_pct": 8.2,
-   "en_casas_de_opendoor": 16,
+   "attach_pct": 8.5,
+   "en_casas_de_opendoor": 17,
    "liberaciones_cartera_antigua": 14,
    "lista": [
     {
@@ -2103,7 +2131,7 @@
     },
     {
      "f": "2026-11-18",
-     "od": false,
+     "od": true,
      "pg": 25,
      "rn": "20260660928"
     },
@@ -2207,8 +2235,8 @@
    "primera": "2026-07-15",
    "total_desde_relanzamiento": 19,
    "ultimos_30d": 3,
-   "ventas_od_con_ohl": 16,
-   "ventas_od_desde_primera": 196
+   "ventas_od_con_ohl": 17,
+   "ventas_od_desde_primera": 200
   },
   "osn": {
    "fiduciario_90d": 1,
@@ -2216,7 +2244,7 @@
   },
   "registro": {
    "desde": "2026-01-01",
-   "documentos": 1195,
+   "documentos": 1201,
    "meses": [
     {
      "m": "2004-03",
@@ -2345,21 +2373,22 @@
      "ventas_ohl": 5
     },
     {
-     "compras": 22,
+     "compras": 25,
      "hipotecas_ohl": 2,
      "m": "2026-11",
      "osn_otros": 4,
      "p_compra": null,
      "p_venta": null,
-     "pendientes": 40,
-     "ventas": 15
+     "pendientes": 33,
+     "ventas": 19,
+     "ventas_ohl": 1
     },
     {
      "hipotecas_ohl": 1,
      "m": "2026-12",
      "p_compra": null,
      "p_venta": null,
-     "pendientes": 11
+     "pendientes": 17
     }
    ],
    "semanas": [
@@ -2530,11 +2559,12 @@
      "ventas": 9
     },
     {
-     "compras": 2,
+     "compras": 5,
      "hipotecas_ohl": 2,
-     "pendientes": 22,
+     "pendientes": 15,
      "s": "2026-11-16",
-     "ventas": 2
+     "ventas": 6,
+     "ventas_ohl": 1
     },
     {
      "pendientes": 12,
@@ -2543,7 +2573,7 @@
     {
      "hipotecas_ohl": 1,
      "osn_otros": 1,
-     "pendientes": 15,
+     "pendientes": 21,
      "s": "2026-11-30"
     }
    ],
@@ -2557,14 +2587,66 @@
     "osn_otro": 1,
     "osn_sustitucion": 6,
     "otro_od": 6,
-    "traspaso": 53,
+    "traspaso": 52,
     "venta": 101
    }
   },
   "ventas_emparejadas": {
-   "con_perdida": 35,
-   "dias_mediana": 105,
+   "con_perdida": 37,
+   "dias_mediana": 104,
    "lista": [
+    {
+     "apn": "13439533",
+     "ciudad": "Mesa",
+     "compra_f": "2026-09-30",
+     "compra_p": null,
+     "cp": "85202",
+     "detectada": "2026-12-08",
+     "dias": 49,
+     "sqft": 988,
+     "venta_escritura": "20260660927",
+     "venta_f": "2026-11-18",
+     "venta_p": null
+    },
+    {
+     "apn": "30126772",
+     "ciudad": "Phoenix",
+     "compra_f": "2026-08-31",
+     "compra_p": 427600,
+     "cp": "85042",
+     "detectada": "2026-12-08",
+     "dias": 79,
+     "sqft": 1902,
+     "venta_escritura": "20260660186",
+     "venta_f": "2026-11-18",
+     "venta_p": null
+    },
+    {
+     "apn": "50917273",
+     "ciudad": "Surprise",
+     "compra_f": "2026-05-14",
+     "compra_p": 355000,
+     "cp": "85379",
+     "detectada": "2026-12-08",
+     "dias": 188,
+     "sqft": 1495,
+     "venta_escritura": "20260661115",
+     "venta_f": "2026-11-18",
+     "venta_p": null
+    },
+    {
+     "apn": "11849041",
+     "ciudad": "Phoenix",
+     "compra_f": "2026-09-28",
+     "compra_p": null,
+     "cp": "85003",
+     "detectada": "2026-12-08",
+     "dias": 50,
+     "sqft": 1585,
+     "venta_escritura": "20260658282",
+     "venta_f": "2026-11-17",
+     "venta_p": null
+    },
     {
      "apn": "10597517",
      "ciudad": "Phoenix",
@@ -2716,10 +2798,13 @@
      "cp": "85233",
      "detectada": "2026-11-24",
      "dias": 229,
+     "margen_bruto": -16800,
+     "margen_bruto_pct": -4.22,
+     "precio_visto": "2026-12-08",
      "sqft": 1543,
      "venta_escritura": "20260644084",
      "venta_f": "2026-11-09",
-     "venta_p": null
+     "venta_p": 381000
     },
     {
      "apn": "50919562",
@@ -2729,10 +2814,13 @@
      "cp": "85379",
      "detectada": "2026-11-21",
      "dias": 91,
+     "margen_bruto": -45100,
+     "margen_bruto_pct": -9.91,
+     "precio_visto": "2026-12-08",
      "sqft": 2066,
      "venta_escritura": "20260641149",
      "venta_f": "2026-11-06",
-     "venta_p": null
+     "venta_p": 410000
     },
     {
      "apn": "20141039",
@@ -2742,10 +2830,11 @@
      "cp": "85083",
      "detectada": "2026-11-20",
      "dias": 7,
+     "precio_visto": "2026-12-08",
      "sqft": 3153,
      "venta_escritura": "20260639128",
      "venta_f": "2026-11-05",
-     "venta_p": null
+     "venta_p": 565000
     },
     {
      "apn": "50007260",
@@ -3414,74 +3503,10 @@
      "venta_escritura": "20260575604",
      "venta_f": "2026-10-02",
      "venta_p": 420700
-    },
-    {
-     "apn": "10484710",
-     "ciudad": "Laveen",
-     "compra_f": "2026-05-15",
-     "compra_p": 425000,
-     "cp": "85339",
-     "detectada": "2026-10-19",
-     "dias": 140,
-     "margen_bruto": -53000,
-     "margen_bruto_pct": -12.47,
-     "precio_visto": "2026-11-03",
-     "sqft": 2598,
-     "venta_escritura": "20260576691",
-     "venta_f": "2026-10-02",
-     "venta_p": 372000
-    },
-    {
-     "apn": "31311544",
-     "ciudad": "Gilbert",
-     "compra_f": "2026-06-02",
-     "compra_p": 447500,
-     "cp": "85295",
-     "detectada": "2026-10-19",
-     "dias": 122,
-     "margen_bruto": 37500,
-     "margen_bruto_pct": 8.38,
-     "precio_visto": "2026-11-03",
-     "sqft": 1956,
-     "venta_escritura": "20260576204",
-     "venta_f": "2026-10-02",
-     "venta_p": 485000
-    },
-    {
-     "apn": "14904270",
-     "ciudad": "Phoenix",
-     "compra_f": "2026-06-25",
-     "compra_p": 340700,
-     "cp": "85029",
-     "detectada": "2026-10-19",
-     "dias": 98,
-     "margen_bruto": -15700,
-     "margen_bruto_pct": -4.61,
-     "precio_visto": "2026-10-30",
-     "sqft": 1155,
-     "venta_escritura": "20260573848",
-     "venta_f": "2026-10-01",
-     "venta_p": 325000
-    },
-    {
-     "apn": "20016796",
-     "ciudad": "Peoria",
-     "compra_f": "2026-06-18",
-     "compra_p": 505500,
-     "cp": "85382",
-     "detectada": "2026-10-19",
-     "dias": 105,
-     "margen_bruto": 9500,
-     "margen_bruto_pct": 1.88,
-     "precio_visto": "2026-11-03",
-     "sqft": 1903,
-     "venta_escritura": "20260574129",
-     "venta_f": "2026-10-01",
-     "venta_p": 515000
     }
    ],
-   "margen_bruto_pct_mediana": 0.23,
-   "n": 87
+   "margen_bruto_pct_mediana": -0.28,
+   "n": 91
   }
  },
  "mercado": {
@@ -3730,9 +3755,8 @@
   ],
   "metros": [
    {
-    "activos": 20646.0,
+    "activos": 21304.0,
     "activos_serie": [
-     15263.0,
      16064.0,
      15085.0,
      15866.0,
@@ -3755,17 +3779,17 @@
      18731.0,
      17661.0,
      17707.0,
-     18437.0,
-     20646.0
+     18438.0,
+     20648.0,
+     21304.0
     ],
-    "activos_yoy_pct": 9.6,
+    "activos_yoy_pct": 12.3,
     "cbsa": "38060",
-    "con_rebaja_pct": 46.3,
-    "con_rebaja_pct_hace_1a": 50.4,
-    "dom": 59.0,
-    "dom_hace_1a": 59.0,
+    "con_rebaja_pct": 39.8,
+    "con_rebaja_pct_hace_1a": 47.3,
+    "dom": 66.0,
+    "dom_hace_1a": 60.0,
     "dom_serie": [
-     52.0,
      54.0,
      66.0,
      67.0,
@@ -3789,17 +3813,17 @@
      67.0,
      67.0,
      62.0,
-     59.0
+     59.0,
+     66.0
     ],
     "estado": "AZ",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Phoenix",
-    "precio": 475000.0
+    "precio": 476473.0
    },
    {
-    "activos": 28952.0,
+    "activos": 28025.0,
     "activos_serie": [
-     25909.0,
      25495.0,
      22744.0,
      21423.0,
@@ -3823,16 +3847,16 @@
      29742.0,
      29549.0,
      29364.0,
-     28952.0
+     28952.0,
+     28025.0
     ],
     "activos_yoy_pct": -1.7,
     "cbsa": "19100",
-    "con_rebaja_pct": 41.0,
-    "con_rebaja_pct_hace_1a": 45.5,
-    "dom": 64.0,
+    "con_rebaja_pct": 38.4,
+    "con_rebaja_pct_hace_1a": 39.8,
+    "dom": 66.0,
     "dom_hace_1a": 64.0,
     "dom_serie": [
-     57.0,
      58.0,
      66.0,
      69.0,
@@ -3856,17 +3880,17 @@
      54.0,
      58.0,
      62.0,
-     64.0
+     64.0,
+     66.0
     ],
     "estado": "TX",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Dallas-Fort Worth",
-    "precio": 419900.0
+    "precio": 412450.0
    },
    {
-    "activos": 35620.0,
+    "activos": 34898.0,
     "activos_serie": [
-     27673.0,
      27781.0,
      26768.0,
      25876.0,
@@ -3889,17 +3913,17 @@
      34721.0,
      35603.0,
      35920.0,
-     35898.0,
-     35620.0
+     35899.0,
+     35620.0,
+     34898.0
     ],
-    "activos_yoy_pct": 4.9,
+    "activos_yoy_pct": 3.4,
     "cbsa": "26420",
-    "con_rebaja_pct": 29.9,
-    "con_rebaja_pct_hace_1a": 31.6,
-    "dom": 57.0,
+    "con_rebaja_pct": 25.6,
+    "con_rebaja_pct_hace_1a": 28.8,
+    "dom": 61.0,
     "dom_hace_1a": 57.0,
     "dom_serie": [
-     51.0,
      53.0,
      59.0,
      62.0,
@@ -3923,17 +3947,17 @@
      50.0,
      52.0,
      55.0,
-     57.0
+     57.0,
+     61.0
     ],
     "estado": "TX",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Houston",
-    "precio": 350000.0
+    "precio": 349900.0
    },
    {
-    "activos": 30005.0,
+    "activos": 29455.0,
     "activos_serie": [
-     24368.0,
      24527.0,
      22740.0,
      21293.0,
@@ -3956,17 +3980,17 @@
      28899.0,
      29298.0,
      29580.0,
-     29735.0,
-     30005.0
+     29734.0,
+     30009.0,
+     29455.0
     ],
-    "activos_yoy_pct": 5.6,
+    "activos_yoy_pct": 6.2,
     "cbsa": "12060",
-    "con_rebaja_pct": 35.2,
-    "con_rebaja_pct_hace_1a": 38.1,
-    "dom": 61.0,
-    "dom_hace_1a": 60.0,
+    "con_rebaja_pct": 33.6,
+    "con_rebaja_pct_hace_1a": 33.5,
+    "dom": 67.0,
+    "dom_hace_1a": 61.0,
     "dom_serie": [
-     53.0,
      59.0,
      65.0,
      66.0,
@@ -3990,17 +4014,17 @@
      56.0,
      59.0,
      60.0,
-     61.0
+     61.0,
+     67.0
     ],
     "estado": "GA",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Atlanta",
-    "precio": 412000.0
+    "precio": 402500.0
    },
    {
-    "activos": 11547.0,
+    "activos": 11425.0,
     "activos_serie": [
-     7468.0,
      7267.0,
      6696.0,
      6377.0,
@@ -4023,17 +4047,17 @@
      10954.0,
      11222.0,
      11263.0,
-     11182.0,
-     11547.0
+     11183.0,
+     11544.0,
+     11425.0
     ],
-    "activos_yoy_pct": 13.2,
+    "activos_yoy_pct": 16.6,
     "cbsa": "16740",
-    "con_rebaja_pct": 45.2,
-    "con_rebaja_pct_hace_1a": 49.7,
-    "dom": 65.0,
-    "dom_hace_1a": 59.0,
+    "con_rebaja_pct": 35.6,
+    "con_rebaja_pct_hace_1a": 40.7,
+    "dom": 69.0,
+    "dom_hace_1a": 62.0,
     "dom_serie": [
-     52.0,
      55.0,
      63.0,
      67.0,
@@ -4057,17 +4081,17 @@
      57.0,
      61.0,
      64.0,
-     65.0
+     65.0,
+     69.0
     ],
     "estado": "NC",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Charlotte",
-    "precio": 419900.0
+    "precio": 409750.0
    },
    {
-    "activos": 6130.0,
+    "activos": 5850.0,
     "activos_serie": [
-     4367.0,
      4299.0,
      3777.0,
      3528.0,
@@ -4090,17 +4114,17 @@
      5788.0,
      5964.0,
      6024.0,
-     6125.0,
-     6130.0
+     6126.0,
+     6134.0,
+     5850.0
     ],
-    "activos_yoy_pct": 7.5,
+    "activos_yoy_pct": 4.6,
     "cbsa": "39580",
-    "con_rebaja_pct": 45.5,
-    "con_rebaja_pct_hace_1a": 47.9,
-    "dom": 64.0,
-    "dom_hace_1a": 60.0,
+    "con_rebaja_pct": 38.5,
+    "con_rebaja_pct_hace_1a": 39.6,
+    "dom": 74.0,
+    "dom_hace_1a": 65.0,
     "dom_serie": [
-     52.0,
      57.0,
      70.0,
      71.0,
@@ -4124,17 +4148,17 @@
      54.0,
      59.0,
      59.0,
-     64.0
+     64.0,
+     74.0
     ],
     "estado": "NC",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Raleigh",
-    "precio": 445000.0
+    "precio": 440000.0
    },
    {
-    "activos": 18190.0,
+    "activos": 18314.0,
     "activos_serie": [
-     15796.0,
      16065.0,
      15748.0,
      15932.0,
@@ -4158,16 +4182,16 @@
      18292.0,
      17996.0,
      17965.0,
-     18190.0
+     18177.0,
+     18314.0
     ],
-    "activos_yoy_pct": -2.3,
+    "activos_yoy_pct": -0.7,
     "cbsa": "45300",
-    "con_rebaja_pct": 39.6,
-    "con_rebaja_pct_hace_1a": 42.0,
-    "dom": 77.0,
-    "dom_hace_1a": 79.0,
+    "con_rebaja_pct": 38.7,
+    "con_rebaja_pct_hace_1a": 37.8,
+    "dom": 78.0,
+    "dom_hace_1a": 78.0,
     "dom_serie": [
-     72.0,
      74.0,
      72.0,
      70.0,
@@ -4191,17 +4215,17 @@
      72.0,
      74.0,
      76.0,
-     77.0
+     77.0,
+     78.0
     ],
     "estado": "FL",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Tampa",
-    "precio": 385000.0
+    "precio": 382000.0
    },
    {
-    "activos": 14090.0,
+    "activos": 14065.0,
     "activos_serie": [
-     12413.0,
      12645.0,
      12254.0,
      12160.0,
@@ -4225,16 +4249,16 @@
      13771.0,
      13817.0,
      13869.0,
-     14090.0
+     14091.0,
+     14065.0
     ],
-    "activos_yoy_pct": 2.8,
+    "activos_yoy_pct": 4.0,
     "cbsa": "36740",
-    "con_rebaja_pct": 36.8,
-    "con_rebaja_pct_hace_1a": 36.8,
-    "dom": 78.0,
-    "dom_hace_1a": 81.0,
+    "con_rebaja_pct": 33.6,
+    "con_rebaja_pct_hace_1a": 33.7,
+    "dom": 81.0,
+    "dom_hace_1a": 80.0,
     "dom_serie": [
-     69.0,
      73.0,
      80.0,
      81.0,
@@ -4258,17 +4282,17 @@
      74.0,
      75.0,
      77.0,
-     78.0
+     78.0,
+     81.0
     ],
     "estado": "FL",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Orlando",
-    "precio": 405000.0
+    "precio": 401495.0
    },
    {
-    "activos": 7865.0,
+    "activos": 7820.0,
     "activos_serie": [
-     8589.0,
      8581.0,
      8138.0,
      8049.0,
@@ -4292,16 +4316,16 @@
      7813.0,
      7774.0,
      7799.0,
-     7865.0
+     7866.0,
+     7820.0
     ],
-    "activos_yoy_pct": -10.9,
+    "activos_yoy_pct": -8.2,
     "cbsa": "27260",
-    "con_rebaja_pct": 41.7,
-    "con_rebaja_pct_hace_1a": 43.9,
-    "dom": 66.0,
-    "dom_hace_1a": 76.0,
+    "con_rebaja_pct": 39.4,
+    "con_rebaja_pct_hace_1a": 39.6,
+    "dom": 71.0,
+    "dom_hace_1a": 78.0,
     "dom_serie": [
-     70.0,
      72.0,
      78.0,
      74.0,
@@ -4325,17 +4349,17 @@
      63.0,
      65.0,
      66.0,
-     66.0
+     66.0,
+     71.0
     ],
     "estado": "FL",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Jacksonville",
-    "precio": 375000.0
+    "precio": 370000.0
    },
    {
-    "activos": 12145.0,
+    "activos": 11878.0,
     "activos_serie": [
-     9200.0,
      9540.0,
      8170.0,
      7595.0,
@@ -4359,16 +4383,16 @@
      12191.0,
      12197.0,
      12150.0,
-     12145.0
+     12146.0,
+     11878.0
     ],
-    "activos_yoy_pct": 11.9,
+    "activos_yoy_pct": 11.2,
     "cbsa": "34980",
-    "con_rebaja_pct": 34.2,
-    "con_rebaja_pct_hace_1a": 37.6,
-    "dom": 63.0,
-    "dom_hace_1a": 61.0,
+    "con_rebaja_pct": 30.5,
+    "con_rebaja_pct_hace_1a": 32.7,
+    "dom": 66.0,
+    "dom_hace_1a": 63.0,
     "dom_serie": [
-     54.0,
      64.0,
      66.0,
      65.0,
@@ -4392,17 +4416,17 @@
      58.0,
      60.0,
      62.0,
-     63.0
+     63.0,
+     66.0
     ],
     "estado": "TN",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Nashville",
-    "precio": 529900.0
+    "precio": 523016.0
    },
    {
-    "activos": 13792.0,
+    "activos": 13207.0,
     "activos_serie": [
-     11362.0,
      11542.0,
      11017.0,
      10563.0,
@@ -4425,17 +4449,17 @@
      14140.0,
      14217.0,
      14325.0,
-     14105.0,
-     13792.0
+     14104.0,
+     13791.0,
+     13207.0
     ],
-    "activos_yoy_pct": 2.5,
+    "activos_yoy_pct": -0.7,
     "cbsa": "41700",
-    "con_rebaja_pct": 40.1,
-    "con_rebaja_pct_hace_1a": 42.4,
-    "dom": 74.0,
-    "dom_hace_1a": 74.0,
+    "con_rebaja_pct": 30.2,
+    "con_rebaja_pct_hace_1a": 36.7,
+    "dom": 80.0,
+    "dom_hace_1a": 71.0,
     "dom_serie": [
-     70.0,
      71.0,
      74.0,
      78.0,
@@ -4459,17 +4483,17 @@
      65.0,
      68.0,
      71.0,
-     74.0
+     74.0,
+     80.0
     ],
     "estado": "TX",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "San Antonio",
-    "precio": 319900.0
+    "precio": 316500.0
    },
    {
-    "activos": 11631.0,
+    "activos": 10765.0,
     "activos_serie": [
-     10356.0,
      9815.0,
      8267.0,
      7494.0,
@@ -4493,16 +4517,16 @@
      12655.0,
      12517.0,
      12083.0,
-     11631.0
+     11631.0,
+     10765.0
     ],
-    "activos_yoy_pct": 1.3,
+    "activos_yoy_pct": 1.5,
     "cbsa": "12420",
-    "con_rebaja_pct": 38.2,
-    "con_rebaja_pct_hace_1a": 40.5,
-    "dom": 84.0,
-    "dom_hace_1a": 79.0,
+    "con_rebaja_pct": 31.8,
+    "con_rebaja_pct_hace_1a": 37.7,
+    "dom": 88.0,
+    "dom_hace_1a": 81.0,
     "dom_serie": [
-     73.0,
      77.0,
      80.0,
      82.0,
@@ -4526,17 +4550,17 @@
      67.0,
      73.0,
      80.0,
-     84.0
+     84.0,
+     88.0
     ],
     "estado": "TX",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "Austin",
-    "precio": 439650.0
+    "precio": 435000.0
    },
    {
-    "activos": 1183520.0,
+    "activos": 1161659.0,
     "activos_serie": [
-     955135.0,
      953465.0,
      872818.0,
      830799.0,
@@ -4560,16 +4584,16 @@
      1126252.0,
      1140035.0,
      1161615.0,
-     1183520.0
+     1183520.0,
+     1161659.0
     ],
-    "activos_yoy_pct": 7.4,
+    "activos_yoy_pct": 8.2,
     "cbsa": "US",
-    "con_rebaja_pct": 33.3,
-    "con_rebaja_pct_hace_1a": 35.3,
-    "dom": 63.0,
-    "dom_hace_1a": 63.0,
+    "con_rebaja_pct": 29.8,
+    "con_rebaja_pct_hace_1a": 30.5,
+    "dom": 67.0,
+    "dom_hace_1a": 64.0,
     "dom_serie": [
-     58.0,
      62.0,
      70.0,
      73.0,
@@ -4593,14 +4617,15 @@
      57.0,
      60.0,
      61.0,
-     63.0
+     63.0,
+     67.0
     ],
     "estado": "US",
-    "mes": "2026-10",
+    "mes": "2026-11",
     "nombre": "United States",
-    "precio": 415000.0
+    "precio": 402500.0
    }
   ]
  },
- "obtenido_utc": "2026-12-07T05:12:28+00:00"
+ "obtenido_utc": "2026-12-08T03:53:25+00:00"
 }

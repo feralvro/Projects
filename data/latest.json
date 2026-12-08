@@ -1,29 +1,51 @@
 {
  "altas_por_estado": {
-  "AZ": 1,
-  "CA": 1,
-  "DC": 1,
+  "AZ": 4,
+  "CA": 5,
+  "CO": 1,
+  "FL": 2,
+  "GA": 9,
   "IN": 1,
-  "MD": 1,
-  "NC": 1,
-  "NV": 1
+  "MN": 1,
+  "NC": 6,
+  "NJ": 1,
+  "NV": 1,
+  "OH": 1,
+  "SC": 2,
+  "TN": 1,
+  "TX": 4,
+  "VA": 3
  },
  "aviso": "Conteo propio sobre el sitemap publico de Opendoor. Solo ve lo que esta anunciado a la venta: no ve lo comprado y aun sin listar ni lo que esta bajo contrato. Una casa que desaparece puede haberse vendido, retirado o vuelto a listar con otra direccion: NO afirmar que se ha vendido. La antiguedad se cuenta desde que empezamos a medir, salvo los campos '_real_', que usan la fecha de publicacion de la propia ficha. Las casas de la primera foto no cuentan para edades ni cohortes.",
  "bajas_por_estado": {
+  "AZ": 2,
+  "CA": 1,
   "CO": 1,
-  "CT": 1,
   "FL": 1,
-  "IN": 1,
-  "NV": 2
+  "GA": 6,
+  "IL": 2,
+  "IN": 2,
+  "KY": 1,
+  "LA": 2,
+  "MI": 1,
+  "MN": 2,
+  "MO": 1,
+  "NC": 12,
+  "NV": 2,
+  "OR": 1,
+  "SC": 2,
+  "TN": 2,
+  "TX": 11,
+  "VA": 2
  },
  "clasificacion": {
-  "a_venta_30d": 1731,
-  "a_venta_hoy": 523,
-  "clasificadas": 5287,
+  "a_venta_30d": 1708,
+  "a_venta_hoy": 0,
+  "clasificadas": 5275,
   "cobertura_pct": 100.0,
-  "dias_proximamente_mediana": 27,
-  "en_venta": 5268,
-  "en_venta_estimadas": 5268,
+  "dias_proximamente_mediana": 27.0,
+  "en_venta": 5256,
+  "en_venta_estimadas": 5256,
   "nota": "'Available soon': casas que ya son de Opendoor (lo dice la propia ficha) pero aun sin precio ni a la venta, normalmente en reforma. Estan en el sitemap. Las estimadas extrapolan la proporcion de las fichas ya leidas al total.",
   "pendiente": 0,
   "precio_previsto_mediana": 1410927.0,
@@ -50,7 +72,7 @@
   {
    "n": 434,
    "s30": 11.5,
-   "s60": 25.6,
+   "s60": 25.3,
    "s7": 2.5,
    "s90": null,
    "semana": "2026-09-28"
@@ -89,7 +111,7 @@
   },
   {
    "n": 261,
-   "s30": null,
+   "s30": 2.7,
    "s60": null,
    "s7": 0.0,
    "s90": null,
@@ -128,7 +150,7 @@
    "semana": "2026-11-30"
   },
   {
-   "n": 3,
+   "n": 31,
    "s30": null,
    "s60": null,
    "s7": null,
@@ -136,23 +158,23 @@
    "semana": "2026-12-07"
   }
  ],
- "cp_distintos": 2734,
+ "cp_distintos": 2735,
  "cp_top_25": {
   "27603": 10,
   "27703": 10,
   "28025": 10,
   "28078": 10,
-  "28215": 14,
+  "28215": 13,
   "28277": 12,
   "29229": 11,
   "29485": 13,
   "29720": 12,
   "30016": 11,
   "30041": 10,
-  "30052": 13,
+  "30052": 14,
   "30135": 16,
   "30157": 15,
-  "30253": 11,
+  "30253": 12,
   "30680": 11,
   "37042": 13,
   "37211": 11,
@@ -164,49 +186,49 @@
   "85338": 12,
   "85396": 12
  },
- "dias_hasta_salir_mediana": 52.0,
- "dias_listadas_mediana": 71,
- "dias_mercado_real_mediana": 111,
+ "dias_hasta_salir_mediana": 54,
+ "dias_listadas_mediana": 72,
+ "dias_mercado_real_mediana": 85,
  "edad_listadas": {
-  "0-7": 141,
+  "0-7": 169,
   "120+": 0,
-  "31-60": 974,
-  "61-90": 3623,
-  "8-30": 549,
+  "31-60": 961,
+  "61-90": 3625,
+  "8-30": 520,
   "91-120": 0
  },
- "edad_real_base": 3976,
+ "edad_real_base": 3935,
  "edad_real_listadas": {
-  "0-7": 87,
-  "120+": 1101,
-  "31-60": 973,
-  "61-90": 894,
-  "8-30": 387,
-  "91-120": 534
+  "0-7": 53,
+  "120+": 1090,
+  "31-60": 939,
+  "61-90": 853,
+  "8-30": 409,
+  "91-120": 591
  },
- "edad_real_listadas_mediana": 81.0,
+ "edad_real_listadas_mediana": 81,
  "edad_salidas_30d": {
   "0-7": 2,
   "120+": 0,
-  "31-60": 128,
-  "61-90": 22,
+  "31-60": 130,
+  "61-90": 27,
   "8-30": 43,
   "91-120": 0
  },
  "empleo": {
   "claves": {
-   "escrow_title": 2,
+   "escrow_title": 1,
    "hipoteca": 1,
-   "operaciones_casas": 3,
+   "operaciones_casas": 4,
    "pricing": 3
   },
   "metodo": "enlaces",
   "por_departamento": {
    "Finance": 7,
    "Growth & Marketing": 2,
-   "Legal": 5,
+   "Legal": 4,
    "Open Services": 1,
-   "Operations": 4,
+   "Operations": 5,
    "Pricing": 1,
    "Research & Development": 14,
    "Sales & Partnership": 23
@@ -230,12 +252,12 @@
    {
     "d": "Finance",
     "l": null,
-    "t": "Senior Manager, Finance Toronto, Canada"
+    "t": "Senior Manager, Finance Miami, FL"
    },
    {
     "d": "Finance",
     "l": null,
-    "t": "Senior Manager, Finance Miami, FL"
+    "t": "Senior Manager, Finance Toronto, Canada"
    },
    {
     "d": "Finance",
@@ -278,11 +300,6 @@
     "t": "Legal Operations Specialist Toronto, Canada"
    },
    {
-    "d": "Legal",
-    "l": null,
-    "t": "Title & Escrow Compliance Lead Miami, FL · Tempe, AZ"
-   },
-   {
     "d": "Open Services",
     "l": null,
     "t": "AI Engineer - Escrow OS National Miami, FL · Tempe, AZ"
@@ -295,17 +312,22 @@
    {
     "d": "Operations",
     "l": null,
-    "t": "Homes Project Manager Austin, TX · Greensboro, NC · Miami, FL"
+    "t": "Homes Project Manager Miami, FL"
+   },
+   {
+    "d": "Operations",
+    "l": null,
+    "t": "Homes Project Manager Greensboro, NC"
+   },
+   {
+    "d": "Operations",
+    "l": null,
+    "t": "Homes Project Manager Austin, TX"
    },
    {
     "d": "Operations",
     "l": null,
     "t": "Homes Project Manager Toronto, Canada"
-   },
-   {
-    "d": "Operations",
-    "l": null,
-    "t": "Homes Project Manager Miami, FL"
    },
    {
     "d": "Pricing",
@@ -315,17 +337,12 @@
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Agentic Analytics Engineer Miami, FL"
-   },
-   {
-    "d": "Research & Development",
-    "l": null,
     "t": "Agentic Analytics Engineer Toronto, Canada"
    },
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Applied Scientist, AI/ML Toronto, Canada"
+    "t": "Agentic Analytics Engineer Miami, FL"
    },
    {
     "d": "Research & Development",
@@ -335,7 +352,7 @@
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Applied Scientist, Growth Toronto, Canada"
+    "t": "Applied Scientist, AI/ML Toronto, Canada"
    },
    {
     "d": "Research & Development",
@@ -345,7 +362,7 @@
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Applied Scientist, Pricing Miami, FL · Seattle, WA"
+    "t": "Applied Scientist, Growth Toronto, Canada"
    },
    {
     "d": "Research & Development",
@@ -355,12 +372,17 @@
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Data Scientist Toronto, Canada"
+    "t": "Applied Scientist, Pricing Miami, FL · Seattle, WA"
    },
    {
     "d": "Research & Development",
     "l": null,
     "t": "Data Scientist Miami, FL · Seattle, WA"
+   },
+   {
+    "d": "Research & Development",
+    "l": null,
+    "t": "Data Scientist Toronto, Canada"
    },
    {
     "d": "Research & Development",
@@ -375,12 +397,12 @@
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Software Engineer Toronto, Canada"
+    "t": "Software Engineer Miami, FL"
    },
    {
     "d": "Research & Development",
     "l": null,
-    "t": "Software Engineer Miami, FL"
+    "t": "Software Engineer Toronto, Canada"
    },
    {
     "d": "Sales & Partnership",
@@ -460,12 +482,12 @@
    {
     "d": "Sales & Partnership",
     "l": null,
-    "t": "Enterprise Security Engineer Miami, FL"
+    "t": "Enterprise Security Engineer Toronto, Canada"
    },
    {
     "d": "Sales & Partnership",
     "l": null,
-    "t": "Enterprise Security Engineer Toronto, Canada"
+    "t": "Enterprise Security Engineer Miami, FL"
    },
    {
     "d": "Sales & Partnership",
@@ -475,12 +497,12 @@
    {
     "d": "Sales & Partnership",
     "l": null,
-    "t": "Infrastructure Security Engineer Miami, FL"
+    "t": "Infrastructure Security Engineer Toronto, Canada"
    },
    {
     "d": "Sales & Partnership",
     "l": null,
-    "t": "Infrastructure Security Engineer Toronto, Canada"
+    "t": "Infrastructure Security Engineer Miami, FL"
    },
    {
     "d": "Sales & Partnership",
@@ -501,52 +523,52 @@
   "total": 57
  },
  "estados_distintos": 43,
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "fuente": "https://www.opendoor.com/sitemaps/listings.xml",
  "inicio_medicion": "2026-09-27",
- "lastmod_hoy": 0,
- "nuevos": 7,
- "obtenido_utc": "2026-12-07T05:06:09+00:00",
+ "lastmod_hoy": 1,
+ "nuevos": 42,
+ "obtenido_utc": "2026-12-08T03:45:29+00:00",
  "por_estado": {
   "AL": 93,
   "AR": 1,
-  "AZ": 343,
-  "CA": 265,
+  "AZ": 345,
+  "CA": 269,
   "CO": 172,
   "CT": 1,
   "DC": 5,
   "DE": 12,
-  "FL": 419,
-  "GA": 657,
+  "FL": 420,
+  "GA": 660,
   "IA": 1,
   "ID": 12,
-  "IL": 56,
-  "IN": 133,
+  "IL": 54,
+  "IN": 132,
   "KS": 20,
-  "KY": 20,
-  "LA": 25,
+  "KY": 19,
+  "LA": 23,
   "MA": 21,
   "MD": 58,
   "ME": 1,
-  "MI": 61,
-  "MN": 84,
-  "MO": 92,
+  "MI": 60,
+  "MN": 83,
+  "MO": 91,
   "MS": 2,
-  "NC": 652,
+  "NC": 646,
   "NH": 3,
-  "NJ": 28,
+  "NJ": 29,
   "NM": 35,
-  "NV": 96,
+  "NV": 95,
   "NY": 16,
-  "OH": 153,
+  "OH": 154,
   "OK": 50,
-  "OR": 81,
+  "OR": 80,
   "PA": 32,
   "SC": 285,
-  "TN": 236,
-  "TX": 835,
+  "TN": 235,
+  "TX": 828,
   "UT": 25,
-  "VA": 112,
+  "VA": 113,
   "VT": 1,
   "WA": 72,
   "WI": 14,
@@ -555,90 +577,90 @@
  "precios": {
   "ano_construccion_mediana": 1995,
   "bloqueado": false,
-  "cobertura": 5268,
+  "cobertura": 5256,
   "cobertura_pct": 99.6,
   "codigos_http": {
    "200": 600
   },
-  "con_concesion_pct": 22.2,
-  "con_precio_hoy": 591,
-  "con_recorte_pct": 53.8,
-  "concesion_media": 5901,
+  "con_concesion_pct": 22.1,
+  "con_precio_hoy": 590,
+  "con_recorte_pct": 53.6,
+  "concesion_media": 5908,
   "consultadas_hoy": 600,
-  "errores_hoy": 9,
+  "errores_hoy": 10,
   "estado_ficha": {
-   "en_venta": 5268
+   "en_venta": 5256
   },
   "habitaciones_mediana": 3.0,
   "listada_por_top": {},
   "nota": "Cobertura parcial y creciente: se comprueban hasta 600 fichas de propiedad al dia. El precio de venta que ensena Opendoor ya lleva su descuento estandar del 1% sobre el precio de lista; aqui se deshace ese descuento para dar el precio de lista real. Ese 1% NO es un recorte.",
-  "pago_estimado_medio": 1820,
+  "pago_estimado_medio": 1783,
   "precio_mediana": 355000,
   "precio_mediana_por_estado": {
    "AL": 237000,
-   "AZ": 396000,
-   "CA": 581000,
-   "CO": 482500,
+   "AZ": 397000,
+   "CA": 580000,
+   "CO": 486000,
    "DE": 336500,
    "FL": 335000,
-   "GA": 348000,
+   "GA": 349000,
    "ID": 447500,
-   "IL": 324000,
-   "IN": 263000,
+   "IL": 340500,
+   "IN": 269000,
    "KS": 318000,
-   "KY": 335000,
-   "LA": 220000,
-   "MA": 591000,
+   "KY": 337000,
+   "LA": 195000,
+   "MA": 590000,
    "MD": 412500,
    "MI": 280000,
-   "MN": 346000,
-   "MO": 306500,
-   "NC": 332000,
-   "NJ": 586500,
+   "MN": 347000,
+   "MO": 313000,
+   "NC": 333000,
+   "NJ": 588000,
    "NM": 335000,
-   "NV": 410000,
+   "NV": 417000,
    "NY": 620000,
-   "OH": 284000,
+   "OH": 282000,
    "OK": 239500,
-   "OR": 472000,
+   "OR": 478500,
    "PA": 308000,
    "SC": 283000,
    "TN": 360000,
    "TX": 315000,
    "UT": 535000,
-   "VA": 427000,
+   "VA": 430000,
    "WA": 697000,
    "WI": 577500
   },
-  "precio_medio": 412753,
-  "precio_por_sqft_medio": 214,
-  "recorte_medio_hoy_pct": 2.14,
-  "recortes_hoy": 14,
+  "precio_medio": 413914,
+  "precio_por_sqft_medio": 215,
+  "recorte_medio_hoy_pct": 2.15,
+  "recortes_hoy": 73,
   "reparto_precio": {
-   "200-300k": 1363,
-   "300-400k": 1423,
-   "400-500k": 810,
-   "500-750k": 881,
-   "750k+": 368,
-   "<200k": 423
+   "200-300k": 1344,
+   "300-400k": 1419,
+   "400-500k": 815,
+   "500-750k": 880,
+   "750k+": 374,
+   "<200k": 424
   },
-  "retirada_previa_base": 3976,
-  "retirada_previa_pct": 20.3,
+  "retirada_previa_base": 3935,
+  "retirada_previa_pct": 20.1,
   "sqft_mediana": 1817,
-  "valor_listado_estimado": 2182227215,
-  "valor_listado_muestra": 2174384900
+  "valor_listado_estimado": 2183396165,
+  "valor_listado_muestra": 2175531800
  },
  "primera_pasada": false,
- "reapariciones": 4,
- "retencion_precio_hoy": 97.78,
- "retirados": 6,
- "salidas_30d": 987,
- "salidas_7d": 259,
- "total": 5287,
- "urls_sin_patron": 176,
- "valor_salido_30d": 368892000,
- "valor_salido_30d_base": 982,
- "valor_salido_hoy": 2999000,
- "valor_salido_hoy_base": 6,
+ "reapariciones": 14,
+ "retencion_precio_hoy": 97.12,
+ "retirados": 54,
+ "salidas_30d": 1000,
+ "salidas_7d": 263,
+ "total": 5275,
+ "urls_sin_patron": 173,
+ "valor_salido_30d": 371359000,
+ "valor_salido_30d_base": 995,
+ "valor_salido_hoy": 18663000,
+ "valor_salido_hoy_base": 54,
  "version": 3
 }
