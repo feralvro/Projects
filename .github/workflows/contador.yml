@@ -4,7 +4,7 @@ on:
   schedule:
     # Opendoor refresca su sitemap sobre las 06:10 hora del Pacifico (13:10 UTC).
     # Corremos despues, y bastante antes del barrido de las 21:00 UTC.
-    - cron: "37 14 * * *"
+    - cron: "7 4 * * *"
   workflow_dispatch:        # permite lanzarlo a mano desde la pestaña Actions
 
 permissions:
