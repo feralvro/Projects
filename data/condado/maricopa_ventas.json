@@ -1229,10 +1229,13 @@
   "cp": "85209",
   "detectada": "2026-11-24",
   "dias": 120,
+  "margen_bruto": -51200,
+  "margen_bruto_pct": -7.74,
+  "precio_visto": "2026-12-09",
   "sqft": 3338,
   "venta_escritura": "20260647480",
   "venta_f": "2026-11-10",
-  "venta_p": null
+  "venta_p": 610000
  },
  {
   "apn": "20138351",
@@ -1255,10 +1258,13 @@
   "cp": "85085",
   "detectada": "2026-11-27",
   "dias": 90,
+  "margen_bruto": -22400,
+  "margen_bruto_pct": -4.09,
+  "precio_visto": "2026-12-09",
   "sqft": 1931,
   "venta_escritura": "20260650629",
   "venta_f": "2026-11-12",
-  "venta_p": null
+  "venta_p": 525000
  },
  {
   "apn": "50205343",
@@ -1414,6 +1420,19 @@
   "sqft": 2485,
   "venta_escritura": "20260660893",
   "venta_f": "2026-11-18",
+  "venta_p": null
+ },
+ {
+  "apn": "30477125",
+  "ciudad": "Gilbert",
+  "compra_f": "2026-07-07",
+  "compra_p": 594800,
+  "cp": "85298",
+  "detectada": "2026-12-09",
+  "dias": 136,
+  "sqft": 2938,
+  "venta_escritura": "20260664981",
+  "venta_f": "2026-11-20",
   "venta_p": null
  }
 ]
