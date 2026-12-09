@@ -2,11 +2,11 @@
  "aviso": "Registros publicos de los condados. El catastro va con ~2 semanas de retraso sobre el registro. Hipotecas de Opendoor Home Loans: solo Maricopa, no es el volumen nacional. Margen bruto = venta - compra, sin reformas, comisiones ni costes de tenencia. Texas no publica precios de venta.",
  "condados": [
   {
-   "altas": 3,
-   "bajas": 4,
-   "casas": 319,
+   "altas": 6,
+   "bajas": 1,
+   "casas": 324,
    "ciudad": "Phoenix",
-   "dias_en_cartera_mediana": 111,
+   "dias_en_cartera_mediana": 111.0,
    "estado": "AZ",
    "historial": [
     [
@@ -284,18 +284,22 @@
     [
      "2026-12-08",
      319
+    ],
+    [
+     "2026-12-09",
+     324
     ]
    ],
    "id": "maricopa_az",
-   "mas_de_90_dias_pct": 58.3,
+   "mas_de_90_dias_pct": 58.0,
    "nombre": "Maricopa",
    "ok": true,
-   "ultima_fecha": "2026-11-18"
+   "ultima_fecha": "2026-11-20"
   },
   {
-   "altas": 3,
-   "bajas": 2,
-   "casas": 78,
+   "altas": 2,
+   "bajas": 0,
+   "casas": 80,
    "ciudad": "Tucson",
    "dias_en_cartera_mediana": null,
    "estado": "AZ",
@@ -571,6 +575,10 @@
     [
      "2026-12-08",
      78
+    ],
+    [
+     "2026-12-09",
+     80
     ]
    ],
    "id": "pima_az",
@@ -584,7 +592,7 @@
    "bajas": 0,
    "casas": 172,
    "ciudad": "Houston",
-   "dias_en_cartera_mediana": 208.5,
+   "dias_en_cartera_mediana": 209.5,
    "estado": "TX",
    "historial": [
     [
@@ -862,10 +870,14 @@
     [
      "2026-12-08",
      172
+    ],
+    [
+     "2026-12-09",
+     172
     ]
    ],
    "id": "harris_tx",
-   "mas_de_90_dias_pct": 98.8,
+   "mas_de_90_dias_pct": 99.4,
    "nombre": "Harris",
    "ok": true,
    "ultima_fecha": "2026-09-14"
@@ -875,7 +887,7 @@
    "bajas": 0,
    "casas": 103,
    "ciudad": "Dallas norte",
-   "dias_en_cartera_mediana": 119,
+   "dias_en_cartera_mediana": 120,
    "estado": "TX",
    "historial": [
     [
@@ -1149,10 +1161,14 @@
     [
      "2026-12-08",
      103
+    ],
+    [
+     "2026-12-09",
+     103
     ]
    ],
    "id": "collin_tx",
-   "mas_de_90_dias_pct": 68.9,
+   "mas_de_90_dias_pct": 69.9,
    "nombre": "Collin",
    "ok": true,
    "ultima_fecha": "2026-11-19"
@@ -1440,6 +1456,10 @@
     [
      "2026-12-08",
      62
+    ],
+    [
+     "2026-12-09",
+     62
     ]
    ],
    "id": "denton_tx",
@@ -1450,8 +1470,8 @@
   },
   {
    "altas": 0,
-   "bajas": 0,
-   "casas": 53,
+   "bajas": 2,
+   "casas": 51,
    "ciudad": "Austin norte",
    "dias_en_cartera_mediana": null,
    "estado": "TX",
@@ -1731,6 +1751,10 @@
     [
      "2026-12-08",
      53
+    ],
+    [
+     "2026-12-09",
+     51
     ]
    ],
    "id": "williamson_tx",
@@ -2022,6 +2046,10 @@
     [
      "2026-12-08",
      17
+    ],
+    [
+     "2026-12-09",
+     17
     ]
    ],
    "id": "fortbend_tx",
@@ -2032,7 +2060,7 @@
   }
  ],
  "errores": {},
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "llamadas": {
   "collin_tx": 1,
   "denton_tx": 1,
@@ -2040,81 +2068,81 @@
   "fred": 14,
   "harris_tx": 1,
   "maricopa_az": 1,
-  "maricopa_catastro": 35,
-  "maricopa_registro": 20,
+  "maricopa_catastro": 24,
+  "maricopa_registro": 18,
   "pima_az": 1,
   "williamson_tx": 1
  },
  "maricopa": {
   "anuncios_vs_titulo": {
-   "anuncios_maricopa": 224,
-   "cartera_sin_anunciar": 127,
-   "cartera_total": 319,
+   "anuncios_maricopa": 223,
+   "cartera_sin_anunciar": 129,
+   "cartera_total": 324,
    "clases": {
-    "comprada_reciente": 17,
-    "en_cartera": 192,
+    "comprada_reciente": 15,
+    "en_cartera": 195,
     "sin_parcela": 1,
-    "sin_titulo_od": 14
+    "sin_titulo_od": 12
    },
-   "comprobados": 224,
-   "consultas_hoy": 10,
+   "comprobados": 223,
+   "consultas_hoy": 4,
    "nota": "Anuncios de Arizona con CP 850/852/853 (aprox. Maricopa). 'en_cartera': la parcela es de Opendoor en el catastro. 'comprada_reciente': el catastro aun no lo refleja pero hay una escritura reciente de Opendoor con el dueno anterior. 'sin_titulo_od': Opendoor la anuncia pero los registros no la ponen a su nombre (posible venta por cuenta del propietario, o escritura aun no indexada). Retraso del catastro: ~2 semanas.",
-   "pct_titulo_od": 93.7
+   "pct_titulo_od": 94.6
   },
   "cartera": {
-   "ano_mediana": 2003.0,
-   "casas": 319,
+   "ano_mediana": 2002,
+   "casas": 324,
    "ciudades": {
-    "Buckeye": 31,
-    "Chandler": 13,
+    "Buckeye": 30,
+    "Chandler": 14,
     "El Mirage": 10,
     "Gilbert": 29,
     "Glendale": 17,
     "Goodyear": 17,
-    "Litchfield Park": 6,
+    "Litchfield Park": 7,
     "Mesa": 35,
     "Peoria": 20,
-    "Phoenix": 70,
+    "Phoenix": 72,
     "Scottsdale": 15,
     "Surprise": 16
    },
-   "coste_base": 178,
-   "coste_total": 85682730,
-   "dias_en_cartera_mediana": 111,
-   "mas_de_90_dias_pct": 58.3,
+   "coste_base": 177,
+   "coste_total": 85322730,
+   "dias_en_cartera_mediana": 111.0,
+   "mas_de_90_dias_pct": 58.0,
    "por_entidad": {
     "OPENDOOR LLC": 1,
     "OPENDOOR PROPERTY C LLC": 3,
     "OPENDOOR PROPERTY D LLC": 1,
-    "OPENDOOR PROPERTY J LLC": 57,
-    "OPENDOOR PROPERTY TRUST I": 257
+    "OPENDOOR PROPERTY J LLC": 58,
+    "OPENDOOR PROPERTY TRUST I": 261
    },
-   "precio_compra_mediana": 426300,
+   "precio_compra_mediana": 427200,
    "precio_compra_sqft_mediana": 242,
-   "precio_sobre_valor_fiscal": 1.155,
+   "precio_sobre_valor_fiscal": 1.161,
    "reparto_dias_en_cartera": {
-    "0-30": 11,
-    "181-365": 58,
-    "31-60": 60,
+    "0-30": 17,
+    "181-365": 59,
+    "31-60": 57,
     "365+": 13,
     "61-90": 62,
-    "91-180": 115
+    "91-180": 116
    },
    "reparto_precio": {
     "250-300k": 12,
-    "300-400k": 54,
+    "300-400k": 53,
     "400-500k": 50,
     "500-750k": 40,
     "750k+": 15,
     "<250k": 7
    },
-   "retraso_catastro_dias": 20,
-   "sqft_mediana": 1862.0,
-   "ultima_escritura_catastro": "2026-11-18"
+   "retraso_catastro_dias": 19,
+   "sqft_mediana": 1857,
+   "ultima_escritura_catastro": "2026-11-20"
   },
   "hipotecas_ohl": {
-   "attach_pct": 8.5,
-   "en_casas_de_opendoor": 17,
+   "attach_pct": 9.0,
+   "en_casas_de_opendoor": 18,
    "liberaciones_cartera_antigua": 14,
    "lista": [
     {
@@ -2125,7 +2153,7 @@
     },
     {
      "f": "2026-11-18",
-     "od": false,
+     "od": true,
      "pg": 23,
      "rn": "20260660894"
     },
@@ -2235,8 +2263,8 @@
    "primera": "2026-07-15",
    "total_desde_relanzamiento": 19,
    "ultimos_30d": 3,
-   "ventas_od_con_ohl": 17,
-   "ventas_od_desde_primera": 200
+   "ventas_od_con_ohl": 18,
+   "ventas_od_desde_primera": 201
   },
   "osn": {
    "fiduciario_90d": 1,
@@ -2244,7 +2272,7 @@
   },
   "registro": {
    "desde": "2026-01-01",
-   "documentos": 1201,
+   "documentos": 1205,
    "meses": [
     {
      "m": "2004-03",
@@ -2373,31 +2401,25 @@
      "ventas_ohl": 5
     },
     {
-     "compras": 25,
+     "compras": 31,
      "hipotecas_ohl": 2,
      "m": "2026-11",
      "osn_otros": 4,
      "p_compra": null,
      "p_venta": null,
-     "pendientes": 33,
-     "ventas": 19,
-     "ventas_ohl": 1
+     "pendientes": 26,
+     "ventas": 20,
+     "ventas_ohl": 2
     },
     {
      "hipotecas_ohl": 1,
      "m": "2026-12",
      "p_compra": null,
      "p_venta": null,
-     "pendientes": 17
+     "pendientes": 21
     }
    ],
    "semanas": [
-    {
-     "compras": 7,
-     "pendientes": 6,
-     "s": "2026-06-08",
-     "ventas": 10
-    },
     {
      "compras": 14,
      "osn_otros": 1,
@@ -2559,12 +2581,12 @@
      "ventas": 9
     },
     {
-     "compras": 5,
+     "compras": 11,
      "hipotecas_ohl": 2,
-     "pendientes": 15,
+     "pendientes": 8,
      "s": "2026-11-16",
-     "ventas": 6,
-     "ventas_ohl": 1
+     "ventas": 7,
+     "ventas_ohl": 2
     },
     {
      "pendientes": 12,
@@ -2575,10 +2597,14 @@
      "osn_otros": 1,
      "pendientes": 21,
      "s": "2026-11-30"
+    },
+    {
+     "pendientes": 4,
+     "s": "2026-12-07"
     }
    ],
    "ultimos_90d": {
-    "compra": 135,
+    "compra": 138,
     "hipoteca_ohl": 10,
     "interna": 1,
     "liberacion_ohl": 3,
@@ -2587,13 +2613,13 @@
     "osn_otro": 1,
     "osn_sustitucion": 6,
     "otro_od": 6,
-    "traspaso": 52,
+    "traspaso": 49,
     "venta": 101
    }
   },
   "ventas_emparejadas": {
    "con_perdida": 37,
-   "dias_mediana": 104,
+   "dias_mediana": 103.0,
    "lista": [
     {
      "apn": "13439533",
@@ -2631,6 +2657,19 @@
      "dias": 188,
      "sqft": 1495,
      "venta_escritura": "20260661115",
+     "venta_f": "2026-11-18",
+     "venta_p": null
+    },
+    {
+     "apn": "50460635",
+     "ciudad": "Buckeye",
+     "compra_f": "2026-08-21",
+     "compra_p": 360000,
+     "cp": "85326",
+     "detectada": "2026-12-09",
+     "dias": 89,
+     "sqft": 2485,
+     "venta_escritura": "20260660893",
      "venta_f": "2026-11-18",
      "venta_p": null
     },
@@ -3487,26 +3526,10 @@
      "venta_escritura": "20260578545",
      "venta_f": "2026-10-05",
      "venta_p": 535000
-    },
-    {
-     "apn": "14170598",
-     "ciudad": "Mesa",
-     "compra_f": "2026-03-26",
-     "compra_p": 413200,
-     "cp": "85215",
-     "detectada": "2026-10-10",
-     "dias": 190,
-     "margen_bruto": 7500,
-     "margen_bruto_pct": 1.82,
-     "precio_visto": "2026-11-03",
-     "sqft": 1446,
-     "venta_escritura": "20260575604",
-     "venta_f": "2026-10-02",
-     "venta_p": 420700
     }
    ],
    "margen_bruto_pct_mediana": -0.28,
-   "n": 91
+   "n": 92
   }
  },
  "mercado": {
@@ -4627,5 +4650,5 @@
    }
   ]
  },
- "obtenido_utc": "2026-12-08T03:53:25+00:00"
+ "obtenido_utc": "2026-12-09T08:19:25+00:00"
 }

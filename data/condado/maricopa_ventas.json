@@ -1402,5 +1402,18 @@
   "venta_escritura": "20260661115",
   "venta_f": "2026-11-18",
   "venta_p": null
+ },
+ {
+  "apn": "50460635",
+  "ciudad": "Buckeye",
+  "compra_f": "2026-08-21",
+  "compra_p": 360000,
+  "cp": "85326",
+  "detectada": "2026-12-09",
+  "dias": 89,
+  "sqft": 2485,
+  "venta_escritura": "20260660893",
+  "venta_f": "2026-11-18",
+  "venta_p": null
  }
 ]
