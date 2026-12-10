@@ -1245,10 +1245,13 @@
   "cp": "85083",
   "detectada": "2026-11-27",
   "dias": 162,
+  "margen_bruto": -78800,
+  "margen_bruto_pct": -10.67,
+  "precio_visto": "2026-12-10",
   "sqft": 3713,
   "venta_escritura": "20260652610",
   "venta_f": "2026-11-13",
-  "venta_p": null
+  "venta_p": 660000
  },
  {
   "apn": "20402101",
@@ -1274,10 +1277,13 @@
   "cp": "85388",
   "detectada": "2026-11-27",
   "dias": 140,
+  "margen_bruto": -21500,
+  "margen_bruto_pct": -4.58,
+  "precio_visto": "2026-12-10",
   "sqft": 2104,
   "venta_escritura": "20260653273",
   "venta_f": "2026-11-13",
-  "venta_p": null
+  "venta_p": 448000
  },
  {
   "apn": "30349561",
@@ -1287,10 +1293,13 @@
   "cp": "85248",
   "detectada": "2026-12-02",
   "dias": 106,
+  "margen_bruto": 21900,
+  "margen_bruto_pct": 2.73,
+  "precio_visto": "2026-12-10",
   "sqft": 2696,
   "venta_escritura": "20260653782",
   "venta_f": "2026-11-13",
-  "venta_p": null
+  "venta_p": 825000
  },
  {
   "apn": "30412883",
@@ -1300,10 +1309,13 @@
   "cp": "85234",
   "detectada": "2026-12-02",
   "dias": 79,
+  "margen_bruto": -11800,
+  "margen_bruto_pct": -2.47,
+  "precio_visto": "2026-12-10",
   "sqft": 1696,
   "venta_escritura": "20260654156",
   "venta_f": "2026-11-13",
-  "venta_p": null
+  "venta_p": 465000
  },
  {
   "apn": "50207063",
@@ -1313,10 +1325,13 @@
   "cp": "85388",
   "detectada": "2026-12-02",
   "dias": 177,
+  "margen_bruto": -55000,
+  "margen_bruto_pct": -11.46,
+  "precio_visto": "2026-12-10",
   "sqft": 2913,
   "venta_escritura": "20260653489",
   "venta_f": "2026-11-13",
-  "venta_p": null
+  "venta_p": 425000
  },
  {
   "apn": "50207591",
@@ -1326,10 +1341,13 @@
   "cp": "85388",
   "detectada": "2026-12-02",
   "dias": 183,
+  "margen_bruto": -10700,
+  "margen_bruto_pct": -2.1,
+  "precio_visto": "2026-12-10",
   "sqft": 2527,
   "venta_escritura": "20260654203",
   "venta_f": "2026-11-13",
-  "venta_p": null
+  "venta_p": 498000
  },
  {
   "apn": "10597517",
