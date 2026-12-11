@@ -3,8 +3,17 @@ name: Contador diario de inventario $OPEN
 on:
   schedule:
     # Opendoor refresca su sitemap sobre las 06:10 hora del Pacifico (13:10 UTC).
-    # Corremos despues, y bastante antes del barrido de las 21:00 UTC.
-    - cron: "7 4 * * *"
+    # Corremos de madrugada: 02:00 hora de Madrid en invierno (01:00 UTC; en
+    # verano, con el cambio de hora, seria la 03:00 en Madrid; para volver a las
+    # 02:00 hay que cambiar las horas de abajo de 1, 2, 3 a 0, 1, 2).
+    # La rutina que actualiza el Inventory Watch corre a las 06:00 de Madrid
+    # (05:00 UTC en invierno): la pasada tiene que estar publicada antes.
+    # Tres huecos: el principal y dos de respaldo, porque GitHub a veces se salta
+    # o retrasa un cron. Solo cuenta el primero que llegue a ejecutarse (el paso 0
+    # salta los demas si ya hay una pasada de las ultimas 5 horas).
+    - cron: "7 1 * * *"
+    - cron: "37 2 * * *"
+    - cron: "7 3 * * *"
   workflow_dispatch:        # permite lanzarlo a mano desde la pestaña Actions
 
 permissions:
@@ -21,27 +30,48 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - name: 0 · Saltar si ya hay una pasada de las ultimas 5 horas (solo en lanzamientos programados)
+        id: guard
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, datetime as dt
+          skip = "false"
+          if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+              try:
+                  o = json.load(open("data/panel.json"))["inventario"]["obtenido_utc"]
+                  t = dt.datetime.fromisoformat(o.replace("Z", "+00:00"))
+                  if (dt.datetime.now(dt.timezone.utc) - t).total_seconds() < 5 * 3600:
+                      skip = "true"
+              except Exception:
+                  pass
+          print("skip=" + skip)
+          PY
+
+      - if: steps.guard.outputs.skip != 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: 1 · Contar el inventario publicado (sitemap, fichas, empleo)
+        if: steps.guard.outputs.skip != 'true'
         run: python scripts/contar.py
 
       - name: 2 · Registros publicos de los condados y panel
         # Si un condado falla, no se pierde el recuento del paso 1.
+        if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         timeout-minutes: 60
         run: python scripts/registros.py
 
       - name: 3 · Ritmo de salidas, supervivencia, precios y censo de salidas
         # Aditivo: lee lo que dejaron los pasos 1 y 2 y anade la clave "ventas" al panel.
+        if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         timeout-minutes: 15
         run: python scripts/ventas.py
 
       - name: Guardar el resultado en el repositorio
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           git config user.name  "contador"
           git config user.email "contador@users.noreply.github.com"
@@ -53,4 +83,3 @@ jobs:
             git pull --rebase --autostash || true
             git push
           fi
-
