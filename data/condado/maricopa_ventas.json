@@ -1357,10 +1357,13 @@
   "cp": "85041",
   "detectada": "2026-12-03",
   "dias": 140,
+  "margen_bruto": -74850,
+  "margen_bruto_pct": -14.97,
+  "precio_visto": "2026-12-12",
   "sqft": 3156,
   "venta_escritura": "20260657021",
   "venta_f": "2026-11-16",
-  "venta_p": null
+  "venta_p": 425150
  },
  {
   "apn": "50353793",
@@ -1370,10 +1373,13 @@
   "cp": "85375",
   "detectada": "2026-12-03",
   "dias": 220,
+  "margen_bruto": -85400,
+  "margen_bruto_pct": -13.68,
+  "precio_visto": "2026-12-12",
   "sqft": 2593,
   "venta_escritura": "20260656950",
   "venta_f": "2026-11-16",
-  "venta_p": null
+  "venta_p": 539000
  },
  {
   "apn": "11849041",
@@ -1451,6 +1457,45 @@
   "sqft": 2938,
   "venta_escritura": "20260664981",
   "venta_f": "2026-11-20",
+  "venta_p": null
+ },
+ {
+  "apn": "13535087",
+  "ciudad": "Mesa",
+  "compra_f": "2026-05-01",
+  "compra_p": 402000,
+  "cp": "85201",
+  "detectada": "2026-12-12",
+  "dias": 208,
+  "sqft": 1793,
+  "venta_escritura": "20260675718",
+  "venta_f": "2026-11-25",
+  "venta_p": null
+ },
+ {
+  "apn": "30432601",
+  "ciudad": "Mesa",
+  "compra_f": "2026-09-11",
+  "compra_p": 397400,
+  "cp": "85212",
+  "detectada": "2026-12-12",
+  "dias": 74,
+  "sqft": 1564,
+  "venta_escritura": "20260672868",
+  "venta_f": "2026-11-24",
+  "venta_p": null
+ },
+ {
+  "apn": "50170426",
+  "ciudad": "Goodyear",
+  "compra_f": "2026-06-25",
+  "compra_p": 613759,
+  "cp": "85395",
+  "detectada": "2026-12-12",
+  "dias": 152,
+  "sqft": 3105,
+  "venta_escritura": "20260670416",
+  "venta_f": "2026-11-24",
   "venta_p": null
  }
 ]
