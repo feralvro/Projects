@@ -1389,10 +1389,11 @@
   "cp": "85003",
   "detectada": "2026-12-08",
   "dias": 50,
+  "precio_visto": "2026-12-12",
   "sqft": 1585,
   "venta_escritura": "20260658282",
   "venta_f": "2026-11-17",
-  "venta_p": null
+  "venta_p": 539000
  },
  {
   "apn": "13439533",
@@ -1415,10 +1416,13 @@
   "cp": "85042",
   "detectada": "2026-12-08",
   "dias": 79,
+  "margen_bruto": 4400,
+  "margen_bruto_pct": 1.03,
+  "precio_visto": "2026-12-12",
   "sqft": 1902,
   "venta_escritura": "20260660186",
   "venta_f": "2026-11-18",
-  "venta_p": null
+  "venta_p": 432000
  },
  {
   "apn": "50917273",
@@ -1441,10 +1445,13 @@
   "cp": "85326",
   "detectada": "2026-12-09",
   "dias": 89,
+  "margen_bruto": 5000,
+  "margen_bruto_pct": 1.39,
+  "precio_visto": "2026-12-12",
   "sqft": 2485,
   "venta_escritura": "20260660893",
   "venta_f": "2026-11-18",
-  "venta_p": null
+  "venta_p": 365000
  },
  {
   "apn": "30477125",
@@ -1495,6 +1502,32 @@
   "dias": 152,
   "sqft": 3105,
   "venta_escritura": "20260670416",
+  "venta_f": "2026-11-24",
+  "venta_p": null
+ },
+ {
+  "apn": "21137724",
+  "ciudad": "Cave Creek",
+  "compra_f": "2026-10-01",
+  "compra_p": null,
+  "cp": "85331",
+  "detectada": "2026-12-12",
+  "dias": 54,
+  "sqft": 1944,
+  "venta_escritura": "20260671580",
+  "venta_f": "2026-11-24",
+  "venta_p": null
+ },
+ {
+  "apn": "50426310",
+  "ciudad": "Buckeye",
+  "compra_f": "2026-10-01",
+  "compra_p": null,
+  "cp": "85326",
+  "detectada": "2026-12-12",
+  "dias": 54,
+  "sqft": 2485,
+  "venta_escritura": "20260673500",
   "venta_f": "2026-11-24",
   "venta_p": null
  }
